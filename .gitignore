@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.wav
+*.sofa
+*.mp4
+experiments/bandoneon/*.mp3
+experiments/bandoneon/*.csv
+experiments/bandoneon/*.npz
+experiments/bandoneon/*.png
+private/
