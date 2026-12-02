@@ -1,0 +1,2 @@
+dx_um,dt_scale,pressure_pa,cells,cycle,reaction_work_uJ_m,corrected_work_uJ_m,mean_flow_m2_s,alternating_flow_rms_m2_s,slip_m_s,steps
+12.5,1,500,43000,1,2.7101844280011975,2.714436108050413,0.005557069043851429,0.0007845069373004682,0.02705040339222054,1575
