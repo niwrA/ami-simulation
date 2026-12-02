@@ -1,0 +1,2 @@
+pressure_pa,eta_us,cycle,reaction_work_uJ_m,momentum_corrected_work_uJ_m,mean_slip_m_s,mean_inflow_m2_s,steps,elapsed_s
+0,0.012499999999999999,1,-0.4868400376838511,-0.48676753202143863,3.1913557938713105e-05,-5.4020922377272346e-06,426,2.372300148010254
