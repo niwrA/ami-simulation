@@ -1,0 +1,18 @@
+{
+  "target": "Rheinische 142, historical Alfred Arnold reference family; no specific measured specimen yet",
+  "evidence": [
+    {"parameter":"reed_material", "value":"tempered spring steel", "status":"documented material class", "source":"https://www.bottegadelbandoneon.com/la-fisica-del-bandoneon-la-vibrazione-dellancia-libera/"},
+    {"parameter":"young_modulus_Pa", "value":200000000000, "status":"generic engineering assumption; not measured on historical specimens"},
+    {"parameter":"steel_density_kg_m3", "value":7800, "status":"generic engineering assumption; not measured on historical specimens"},
+    {"parameter":"stock_thickness_m", "value":0.0005, "status":"approximate workshop description, not final vibrating-section thickness", "source":"https://www.bottegadelbandoneon.com/la-fisica-del-bandoneon-la-vibrazione-dellancia-libera/"},
+    {"parameter":"tongue_length_m", "value":[0.011,0.040], "status":"approximate workshop range, not a hard bound; workshop frequency range 65-2200 Hz does not establish dimensions at 3951 Hz", "source":"https://www.bottegadelbandoneon.com/la-fisica-del-bandoneon-la-vibrazione-dellancia-libera/"},
+    {"parameter":"tongue_width_m", "value":[0.002,0.0045], "status":"approximate workshop range; highest slightly below 2 mm", "source":"https://www.bottegadelbandoneon.com/la-fisica-del-bandoneon-la-vibrazione-dellancia-libera/"},
+    {"parameter":"end_clearance_m", "value":[0.0001,0.0002], "status":"2006 IfM recommended range, decreasing with pitch; not per-reed measurements", "source":"https://www.ifm-zwota.de/mvr06.pdf", "page":11},
+    {"parameter":"lateral_clearance", "value":"taper common in historical bass; asymmetry and irregularity documented in historical samples", "status":"measured qualitative observations; no per-reed numerical dataset available", "source":"https://inmcv.cultura.gob.ar/media/uploads/site-32/multimedia/Musica%20e%20Investigacion/mei_33_2025/06_mei_33_2025_verecke_95-122.pdf", "printed_pages":[115,116]},
+    {"parameter":"historical_steel_composition", "value":null, "status":"inconclusive EDX/WDX results; no specimen-specific alloy values inferred", "source":"https://inmcv.cultura.gob.ar/media/uploads/site-32/multimedia/Musica%20e%20Investigacion/mei_33_2025/06_mei_33_2025_verecke_95-122.pdf", "printed_page":114},
+    {"parameter":"chamber_length_m", "value":[0.02,0.04], "status":"exploratory v45 assumptions; not measured"},
+    {"parameter":"chamber_volume_m3", "value":0.00001, "status":"legacy assumed volume per side; not measured"},
+    {"parameter":"mechanical_Q", "value":100, "status":"legacy assumption; not measured"},
+    {"parameter":"resting_elevation", "value":"1 percent of tongue length, clipped 60-250 micrometres", "status":"experimental rule; not measured"}
+  ]
+}
