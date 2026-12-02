@@ -1,0 +1,11 @@
+# v0.49 — longitudinal sectional work
+
+First-mode Euler–Bernoulli cantilever, uniform 2 mm wide, 0.22 mm thick steel, rho=7800 kg/m3, E=200 GPa, calculated length 7.15013 mm at 3520 Hz. This is a controlled synthetic reference, not a measured historical reed. Assumed resting profile 75 micrometres times first mode; tip oscillation 20 micrometres. Three-point Gauss–Legendre integration. Local CFD uses v46 equations at dx=25 micrometres, 100 micrometre lateral clearance, 2.5 mm plate, 500 Pa. Three cycles at each station. Independent 2D sections, mirrored across reed centre; no longitudinal flow, actual tip leakage, nonuniform thickness, measured curvature or self-consistent static deflection. No spatial convergence or quadrature convergence demonstrated. Near-root work is very small and not temporally converged.
+
+Local third-cycle work (uJ/m): -0.000375017, +0.237982441, +1.423721228. Integrated work 0.003583245 uJ (3.583 nJ), modal mass 6.126794 mg (same three-point quadrature), Q=100 loss 0.037660686 uJ. Ratio 0.0951455. Conditional Q threshold 1051.02, not an estimate of actual Q. Middle and tip-near work changes 1.22% and 2.48% from cycle two; the near-root relative change is large but negligible in the integral. The tip-near station contributes 78.9% of the net quadrature estimate, not a measured fraction of a real reed.
+
+Pressure sensitivity at the third station only: 800 Pa gives +2.262143479 uJ/m, 58.9% more than 500 Pa. Not a complete 800 Pa span integration. Raising pressure alone has not been demonstrated to solve the excitation deficit. No audio or free-oscillation simulation. The bass and all prior strategies are unchanged.
+
+Reproduce: `OPENBLAS_NUM_THREADS=1 python span.py --station 0 --seconds 15` (repeat to three cycles), then stations 1 and 2, then `python span.py` for integration. `--station 2 --pressure 800` repeats the high pressure test. Checkpoints are written by the v46 section driver. Use `--seconds` for resumable chunks. The two-cycle duplicate of the earlier tip reference was a reproducibility check only, excluded from the integration.
+
+Next: spatial convergence at the tip-near station; explicit 3D end gap and longitudinal pressure distribution, adaptive moving-boundary mesh, measured geometry/damping. Do not select an unvalidated Q solely to force excitation.
