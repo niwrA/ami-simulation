@@ -1,0 +1,7 @@
+# v0.63: Provisional expressive score performance
+
+Both candidate YouTube performances were located, but their audio streams could not be retrieved. No reference-specific gesture inference has been performed. This experiment uses the user's local MusicXML score with the same v0.57/58 physical reed solver and v0.61 curtain area strategy. The shared prescribed pressure envelope, mild timing warp and differing valve opening/release times are interpretative assumptions, not measured player gestures. The pitch-based onset probe uses causal bandpass filtering and a 10 ms RMS window; it includes filter response delay and is only a heuristic. Overlapping notes have independent local simulations and a common imposed pressure curve, not a fully coupled bellows model. The same renderer and output gain as v0.59 were retained. Scores, score-specific event data and rendered copyrighted musical excerpts are not committed.
+
+Run with BANDONEON_LEGACY pointing to experiments/bandoneon, V63_SCORE pointing to the local MusicXML and V63_OUT pointing to an existing output directory. Set OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1.
+
+Results: 29 upper and 31 lower events. Median button anticipation 26.5 and 45.6 ms. For written notes shorter than 350 ms, the median paired RMS amplitude ratio corresponds to +1.83 and +4.89 dB compared with v0.59. Both binaural WAVs are finite and peak below full scale. These comparisons change several performance controls simultaneously; no causal isolation or reference matching is claimed.
