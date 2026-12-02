@@ -36,3 +36,5 @@ Experimental and unvalidated. Most audio comes from reduced-order fluid equation
 Third-party recordings, extracted reference clips and video frames are excluded. No software license has yet been selected; public visibility alone does not grant reuse rights.
 
 - v0.55: matched fine-grid conservative advection and half-step sensitivity; downstream feedback deferred. See experiments/bandoneon/v55/README.md.
+
+- [v0.57: matched register excitation and loudness audit](experiments/bandoneon/v57/README.md)
