@@ -1,0 +1,3 @@
+strategy,seconds,iterations,max_residual,refactors,max_force_difference_N,max_velocity_difference_m_s
+fft,2.7815635699998893,3544,9.92934900547966e-11,0,0,0
+lagged,1.3358918010001162,441,9.421664241210563e-11,4,2.8837812671676788e-15,4.0968717307521274e-10

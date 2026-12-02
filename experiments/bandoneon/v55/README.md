@@ -1,0 +1,16 @@
+# v0.55: matched fine-grid advection and temporal comparison
+
+Starting point: v0.54, 52f87ce. Reused the exact `limited_dx25_initial.npz` for both new calculations (the upwind file is a byte-for-byte copy). Thus unlike v0.54's separate 50 um strategy restarts, all three fine-grid cases share an initial state. 3520 Hz, 500 Pa, 20 um prescribed displacement amplitude, 100 um resting elevation, 100 um side clearance, 2 mm full tongue width, 0.2 mm thickness, 2.5 mm plate, 0.8 mm extruded span, 25 um spatial grid, 10,400 pressure cells. No 3D tip or elastic coupling. Material properties, penalization and pressure equations unchanged. Downstream turbulent feedback is deferred, not removed from the governing equations or artificially suppressed.
+
+100-step matched pressure benchmark: scaled FFT 2.782 s vs lagged sparse 1.336 s (times machine-specific); maximum reaction force difference 2.884e-15 N on single symmetry layer, velocity difference 4.097e-10 m/s. Initial short portions used FFT and the rest used lagged sparse, with pressure residuals below 1e-10. This is a strategy switch, not an altered pressure discretization. The benchmark can be repeated by running the same initial state with fixed 1e-7 s steps for 100 steps; see pressure_benchmark.csv.
+
+Four fine-grid limited cycles at half time step: 1.489985, 1.364190, -6.900000, 3.089429 nJ. Original: 1.478945, 1.349788, -6.971384, 2.771409 nJ. Third-cycle relative work magnitude difference 1.024%; fourth-cycle difference 11.48%. Four fine-grid conservative upwind cycles: 1.712759, 0.612528, 1.701918, 0.199543 nJ. The negative event reproduces at smaller dt but not across spatial advection strategies. Its physical origin remains undetermined. Force audit uses weighted projections on prescribed velocity and displacement; at cycle 3, in-phase force changes from -110.95 to -109.82 uN with timestep refinement. Mean solid-region slip is about 0.025 m/s at that cycle, not larger than previous cycles. Slip is only a volume-weighted diagnostic; it cannot establish that the immersed boundary is accurate. No spatial convergence or time-asymptotic convergence. The shared initial state was interpolated from the 50 um limited solution, so transient flow and initialization sensitivity remain possible. No explicit boundary change or adaptive mesh was implemented. No new audio. Bass configuration unchanged.
+
+Reproduce using NumPy/SciPy, OPENBLAS_NUM_THREADS=1, in this directory (remove only output files to restart, retain initial NPZ):
+
+```
+python spatial.py --strategy upwind --cycles 4 --seconds 12 --dx 25 --dt-factor 1
+python spatial.py --strategy limited --cycles 4 --seconds 12 --dx 25 --dt-factor .5
+python audit.py
+```
+Repeat each simulation command until complete. The driver now selects the lagged pressure solver from the start; original early FFT segments may cause tiny differences. Original-step reference histories copied from v0.54 for reproducibility. Both final states are saved. Next: isolate domain boundary placement and immersed-boundary representation/penalty sensitivity; independently benchmark primary unsteady potential flow; eventually integrate local mesh refinement. Do not fit physical material parameters to the unexplained event.

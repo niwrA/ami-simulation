@@ -34,3 +34,5 @@ Other scripts can be run individually; v0.5 imports v0.4, and v0.9 requires the 
 Experimental and unvalidated. Most audio comes from reduced-order fluid equations and diagnostic acoustic source mixing, not full CFD. The stationary D2Q9 experiment does not yet generate audio. Assumed dimensions and coefficients, excessive excursions, numerical convergence, energy conservation and microphone effects need investigation. Do not treat digital amplitude as calibrated SPL.
 
 Third-party recordings, extracted reference clips and video frames are excluded. No software license has yet been selected; public visibility alone does not grant reuse rights.
+
+- v0.55: matched fine-grid conservative advection and half-step sensitivity; downstream feedback deferred. See experiments/bandoneon/v55/README.md.
