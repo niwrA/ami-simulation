@@ -1,0 +1,2 @@
+dx_um,tip,pressure_pa,fluid_cells,time_ms,steps,qin_m3_s,qout_m3_s,mouth_total_m3_s,mouth_side_m3_s,mouth_end_m3_s,mouth_main_m3_s,max_div_s,max_speed_m_s,elapsed_s
+100.0,0,500,5040,1.5,806,4.260990480358598e-06,4.260990480358593e-06,4.260990480358593e-06,2.2044196162417936e-06,0.0,2.0565708641167996e-06,4.2382763965065356e-10,13.777622601511217,2.018021943000008
