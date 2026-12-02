@@ -1,0 +1,2 @@
+dx_um,offset_mm,pressure_pa,steps,physical_time_ms,tau,inflow_m2_s,outflow_m2_s,relative_flux_mismatch,relative_inlet_drift,max_speed_ms,finite
+25.0,-0.3,500.0,12000,1.0,0.5060333333333333,0.002326937281210584,0.0023336555643942666,0.002878866652897097,0.017632668791985134,33.64643116096953,True

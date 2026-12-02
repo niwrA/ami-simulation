@@ -1,0 +1,13 @@
+# v0.22: fixed side-edge CFD screening
+
+The aim is to replace the empirical v21 aerodynamic force with spatially resolved unsteady CFD. This iteration does NOT yet calculate moving-boundary work or whole-reed forces.
+
+At 500 Pa, 2.5 mm plate, 0.4 mm tongue, 100 um lateral gap, the v06 BGK LBM completes two stationary geometries at 25 um; the open +0.5 mm case fails with division by zero. The aligned 12.5 um case gives a 13% higher inlet flux than 25 um. The first -0.3 mm BGK case is not settled (38% late drift). TRT only completes the -0.3 mm case; aligned and open failed, fine grid timed out. Its CSV contains only the completed result. Both schemes use the same pressure boundary implementation.
+
+A separate incompressible staggered-grid pressure projection solver passes a 100 um plane Poiseuille benchmark at 25 Pa and 1 mm length: flow errors 12.50%, 3.125%, 0.781% for 25, 12.5, 6.25 um respectively. This is a limited steady laminar verification, not validation of the reed jet. Three 25 um reed-edge cases at 500 Pa run for 0.5 ms, inlet fluxes 0.001660, 0.002004, 0.008818 m2/s at offsets -0.3, 0, +0.5 mm. The open case still changes by 1.16% over the last sample interval. The 12.5 um open case times out without a result. First-order donor-cell convection, voxel no-slip walls, incompressible reservoirs, and a 2D local geometry all limit accuracy.
+
+Postprocessing integrates pressure on the local horizontal faces only (no viscous traction), giving 0.2765, 0.2830, 0.1580 N/m span. These are stationary snapshot values, not total reed forces. A single-valued static force curve cannot provide net work over a closed displacement cycle. Do not feed these values into the audio solver. Next steps: moving boundary conservation verification; grid/time/domain convergence; phase-resolved pressure and shear integration with prescribed motion; actual three-dimensional reed/plate/weight geometry and chamber coupling. No new audio.
+
+## Reproduction
+
+Run scripts from a working directory containing the v06 CFD module and the v22 modules. Python dependencies numpy, scipy, numba and matplotlib. Projection commands: `python bandoneon_v22_projection.py --case slit --dx 25 --ms 1 --pressure 25` (repeat dx 12.5 and 6.25); `python bandoneon_v22_projection.py --case edge --dx 25 --offset 0.5 --ms 0.5` (repeat offsets 0 and -0.3). The projection CSV is appended to; remove it before reproducing all cases. `python bandoneon_v22_plot.py` uses the generated NPZ fields. `python bandoneon_v22.py` reproduces the BGK screening. TRT script is an exploratory failed alternative, not a production solver.
