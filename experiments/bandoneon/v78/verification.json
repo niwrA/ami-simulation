@@ -1,0 +1,93 @@
+{
+  "benchmark": [
+    {
+      "dx": 100,
+      "steps": 100,
+      "cells": 1850,
+      "inner": 390,
+      "direct_band_bytes": 636400,
+      "compact_band_bytes": 134160,
+      "direct_ms": 1.482794730002297,
+      "compact_ms": 1.3795591600020884,
+      "speedup": 1.0748322891785607,
+      "force_error": 5.520806929051376e-15,
+      "flow_error": 7.899469212743293e-16,
+      "velocity_error": 6.480098636715334e-16,
+      "residual": 3.012561268994771e-14
+    },
+    {
+      "dx": 50,
+      "steps": 100,
+      "cells": 7500,
+      "inner": 1138,
+      "direct_band_bytes": 5220000,
+      "compact_band_bytes": 792048,
+      "direct_ms": 7.826787239999362,
+      "compact_ms": 5.112998819999746,
+      "speedup": 1.5307625750634832,
+      "force_error": 9.439216322899182e-15,
+      "flow_error": 5.735560316582894e-16,
+      "velocity_error": 1.496959006916011e-15,
+      "residual": 6.085129369395077e-14
+    },
+    {
+      "dx": 25,
+      "steps": 100,
+      "cells": 30200,
+      "inner": 4166,
+      "direct_band_bytes": 42280000,
+      "compact_band_bytes": 5832400,
+      "direct_ms": 72.74726866000236,
+      "compact_ms": 30.28937755000129,
+      "speedup": 2.401741948638996,
+      "force_error": 2.2232854437104174e-14,
+      "flow_error": 9.060286014195492e-16,
+      "velocity_error": 1.8142368187064088e-15,
+      "residual": 1.8202008508095305e-13
+    }
+  ],
+  "restart": [
+    {
+      "dx": 100,
+      "steps": 3000,
+      "cut": 137,
+      "checkpoint_bytes": 34425,
+      "completed_periods": 1,
+      "bitwise_equal": {
+        "u": true,
+        "v": true,
+        "p": true,
+        "z": true,
+        "q": true,
+        "start": true,
+        "t": true,
+        "M": true,
+        "steps": true,
+        "period": true,
+        "rows": true,
+        "maxdiv": true
+      }
+    },
+    {
+      "dx": 25,
+      "steps": 100,
+      "cut": 37,
+      "checkpoint_bytes": 518358,
+      "completed_periods": 0,
+      "bitwise_equal": {
+        "u": true,
+        "v": true,
+        "p": true,
+        "z": true,
+        "q": true,
+        "start": true,
+        "t": true,
+        "M": true,
+        "steps": true,
+        "period": true,
+        "rows": true,
+        "maxdiv": true
+      }
+    }
+  ]
+}
