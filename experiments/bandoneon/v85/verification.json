@@ -1,0 +1,12 @@
+{
+  "bypass_max_errors": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "unconstrained_max_step_energy_residual_J": 1.8681639874375716e-22,
+  "seat_contact_steps": 0,
+  "max_work_per_step_J": 2.631176271692846e-10
+}
