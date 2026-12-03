@@ -1,0 +1,13 @@
+# v0.75 — Axial convergence, higher modes and flow harmonics
+
+Uses the v71 full-width solver and v74 signed modal projection for the same representative D5 uniform treble reed at 800 Pa and 200 um prescribed B1 tip peak. Five periods per strip. The completed main experiment uses 16 independent midpoint strips at 100 um transverse mesh. Three additional calculations at s=0.8125 (8-strip index 6) use 100 um, 100 um with half timestep, and 50 um with standard timestep. Fourier coefficients through harmonic 24 are complex peak coefficients; n=0 is the signed mean. Inlet flux is per unit axial span before integration, and is not a radiated acoustic spectrum. Force uses immersed-fluid momentum correction. Q=100 is assumed, not measured.
+
+Reproduce: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python experiments/bandoneon/v75/convergence.py --out /path/to/output --grids 16 --checks
+
+Archive: coarse_strips.csv contains all five periods, 2250 harmonic rows from 18 cases. fine_strip.csv contains 125 rows from the 50 um case. projection.csv contains 75 projected responses (3 modes x 25 harmonics) for the 16-strip quadrature. flow.csv contains 25 integrated complex volume-flow coefficients. CSVs are byte-exact copies of the previous session's numerical exports. Main script produces JSON, the CSVs are flattened exports of those records. The additional 8-strip calculation is a selected cross-section, not a second complete 8-strip quadrature.
+
+At 16 strips the B2 fifth/sixth/seventh harmonic peak displacements are 42.347/23.570/47.191 nm. Compared with 8 strips, changes are approximately +1.0/+20.7/-7.0 percent. B3 at harmonic 18 is 8.592 nm, largest of the sampled B3 harmonics. These are one-way linear responses, not self-consistent modal displacements. The 16-strip inlet volume-flow derivative has substantial upper harmonics on the coarse grid; no calibrated acoustic output inferred.
+
+Selected strip temporal check: relative complex spectrum difference (harmonics 1–24) on halving dt about 0.37% force and 0.086% flow. Spatial refinement from 100 to 50 um changes the mean force magnitude by only about 0.11%, while force harmonics 5/6/7/9/18 decrease in amplitude by about 88/89/97/79/72 percent. One fine strip cannot establish axial modal-force convergence. The fine case still has two nominal cells across the lateral clearance. The coarse harmonic predictions are not suitable for calibrating the playable instrument. No audio or playable model change.
+
+This commit completes archival of the v0.75 experiments previously executed but not committed. All four numerical files are verified by exact Git blob hashes. See v0.76 for follow-up grid alignment and immersed-boundary regularization tests.
