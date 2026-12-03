@@ -1,0 +1,30 @@
+# v0.77 — Pressure projection acceleration and first 25 um period
+
+The v71 Full solver is retained unchanged. v77 isolates the second (variable-mobility) pressure solve, preserving both projections, geometry, masks, timestep rule, force and immersed-fluid momentum correction. Tests use the v75/v76 selected cross-section at axial position s=0.8125, prescribed center bending peak 148.5018008733691 um, pressure difference 800 Pa, exact FT/FB=11. CPU only, NumPy/SciPy double precision, OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1. No GPU device/toolchain was available. No acoustic synthesis or playable model change.
+
+## Methods
+
+accelerated.py Fast reconstructs a symmetric sparse matrix from the original banded system and uses preconditioned CG with relative tolerance 1e-10, cached sparse LU refreshed at 64 steps or when convergence is poor, and direct sparse fallback. It checks the original algebraic residual. The initial benchmark gave speedups 0.634, 0.709, 1.216 at 100, 50, 25 um; force-history relative L2 errors <=3.08e-12 and flow-history errors <=1.72e-13.
+
+schur.py Schur partitions the original system into a contiguous row-major interior covering the moving mask and two static exterior components. It factors the exterior once and subtracts C^T Aoo^-1 C from the interior matrix, then solves the reduced banded system and reconstructs exterior pressure using the full current RHS. The fluid velocity fields and RHS remain dynamic. Static diagonals and edges (including cross-interface couplings) are checked for exact equality at every step; the implementation fails rather than extrapolating beyond its validated envelope. Schur fill outside the original bandwidth must be <=1e-12. Full-system relative algebraic residual checked at every step. This is exact algebraic elimination subject to floating-point rounding, not a reduced physical model. Only the second projection is accelerated. Both alternatives temporarily replace combined.solveh_banded during a serial call; not thread-safe, use separate processes. The original full band storage is still allocated. The CSV refactors field counts iterative-solver refreshes only, so zero for Schur does not mean zero initial factorization.
+
+## Reproduction
+
+From repository root, prefix each command with OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1:
+
+    python experiments/bandoneon/v77/accelerated.py --bench --steps 100 --out benchmark.json
+    python experiments/bandoneon/v77/schur.py --steps 100 --out schur_benchmark.json
+    python experiments/bandoneon/v77/accelerated.py --dx 100 --periods 1 --method direct --out direct100.csv
+    python experiments/bandoneon/v77/accelerated.py --dx 100 --periods 1 --method schur --out schur100.csv
+    python experiments/bandoneon/v77/accelerated.py --dx 50 --periods 5 --method schur --out schur50.csv
+    python experiments/bandoneon/v77/accelerated.py --dx 25 --periods 1 --method schur --out schur25.csv
+
+## Completed verification
+
+benchmark.json and schur_benchmark.json contain the actual 100-step timing/accuracy tests (separate runs; wall times host/load-dependent, first-use setup included in advance timings, object construction excluded). The Schur speedups are 0.960, 1.401, 1.810 at 100, 50, 25 um; total/repeated-factorization pressure unknowns are 1850/390, 7500/1138, 30200/4166. Short-history force and flow relative L2 differences <=2.23e-14 and <=9.07e-16; maximum algebraic residual 1.821e-13. At 100 um the complete first period has 2816 steps for both methods; relative complex spectra difference over harmonics 1-24 is 1.215e-14 force, 2.189e-14 flow. At 50 um all five periods exactly reproduce v75 fine_strip.csv step counts (3879,3865,3864,3863,3862) and relative complex force/flow differences <=9.50e-14/1.05e-14 over harmonics 1-24. Final base flow drift 0.0049521. Timings for these long runs are not controlled comparative speed benchmarks. CPU profiling (50 subsequent steps at 25 um under concurrent load) identifies remaining costs: repeated banded interior solve, three sparse factor solves per step across both projections, full-band zeroing and assembly. No CUDA performance prediction.
+
+## First full 25 um startup period
+
+8097 integration steps, 1/FB = 1.7168 ms from resting fluid, measured wall time 292.18 s on this host. Maximum relative pressure residual 1.8202e-13, maximum velocity divergence 3.975e-9 1/s. Only one startup period; no settled periodic solution or fine-grid temporal/grid-phase test. First-period comparisons (100/50/25 um): mean signed force N/m -2.423349/-2.437709/-2.441756; mean inlet volume flux m2/s 0.00754281/0.00802175/0.00856285; fundamental force amplitude N/m 0.083090/0.107333/0.130951; ninth harmonic force 0.075781/0.033230/0.025802. First-period relative complex spectra difference, norm(coarser-finer)/norm(finer), harmonics 1-24: 100->50 force 0.57583, flow 0.19837; 50->25 force 0.55336, flow 0.12737. Relative upper flow-derivative indicator sqrt(sum(n^2*abs(q_n)^2, n=5..24))/abs(q_1) = 2.02385/1.57094/1.46325. This decrease is not proof of convergence; individual coefficients remain sensitive, and startup discontinuity contributes spectral leakage. Do not compare the 25 um first period directly with settled v75/v76 period 5. The 25 um mesh has only four nominal cells across the lateral clearance.
+
+verified_spectra.csv.gz contains exact CSV rows from direct100.csv, schur100.csv and schur50.csv with shared header (175 records); schur25.csv contains the 25 new fine-grid records. Fourier convention and immersed-fluid momentum correction as v75. All 200 records archived, including DC. The benchmarks and the executed sources are archived byte-exact. No pressure/velocity field restart was saved, so a longer fine-grid run must restart. Next: compact assembly avoiding full-band allocation, possibly reuse a factorization of the interior block, enable checkpoint/restart and test accelerated approaches against Schur and original direct solve, complete multiple 25 um periods and grid-phase sensitivity before drawing acoustic conclusions. GPU port unimplemented; keep Oblivion supported-run reference unchanged.
