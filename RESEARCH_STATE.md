@@ -1,0 +1,3 @@
+# Research state
+
+Latest: v0.72 exploratory released torsion (see experiments/bandoneon/v72/README.md). Historical v0.71 commit 2f931ad is preserved. Four completed CFD configurations indicate decay of the tested torsional disturbance at 0 and 800 Pa, Q=100, and 800 Pa Q=500. No converged stability threshold yet. Next priority is periodic base-flow convergence and paired displacement/velocity perturbations before fine-grid or acoustic integration. Keep playable v0.68 C / v0.70 extended supported-run Oblivion benchmark unchanged. The uploaded reference WAV is not committed; preserve separately. Commit each completed experiment, including limitations and failed runs.
