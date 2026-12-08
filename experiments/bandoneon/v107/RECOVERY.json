@@ -1,0 +1,59 @@
+{
+  "version": "v107",
+  "original_archive": "v107_research.zip",
+  "original_archive_sha256": "3ea36c5ba723e85ae8194ec5f7e59032996f989e9ed2973c6d22ed66f30e1e15",
+  "recovered": [
+    {
+      "archive_path": "perturbation.py",
+      "path": "experiments/bandoneon/v107/perturbation.py",
+      "git_blob_sha": "d53c94a9c4791e244182968b8d4b03e1bb0e0c68"
+    },
+    {
+      "archive_path": "summarize.py",
+      "path": "experiments/bandoneon/v107/summarize.py",
+      "git_blob_sha": "4616dc07f2d5898f8767460f6c147338b4460da4"
+    },
+    {
+      "archive_path": "flux_split.py",
+      "path": "experiments/bandoneon/v107/flux_split.py",
+      "git_blob_sha": "72304f08a532b980c9ede706629fae5931b08381"
+    },
+    {
+      "archive_path": "energy_budget.py",
+      "path": "experiments/bandoneon/v107/energy_budget.py",
+      "git_blob_sha": "85708a975018574c93664dc6753ce81a90d8b8a7"
+    },
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v107/README.md",
+      "git_blob_sha": "8fbc74345bd413cb8aa24087ca9caef4c8475c44"
+    },
+    {
+      "archive_path": "prior/work/conservative.py",
+      "path": "experiments/bandoneon/v107/prior/work/conservative.py",
+      "git_blob_sha": "68eb8a67593b833faff39b0ab670e4bcffde9369"
+    },
+    {
+      "archive_path": "prior/work/schur.py",
+      "path": "experiments/bandoneon/v107/prior/work/schur.py",
+      "git_blob_sha": "631ed3a7ba1f6af87a904f36dd449fd4ea7ede34"
+    },
+    {
+      "archive_path": "prior/work/cfd/solver/bandoneon_v22_projection.py",
+      "path": "experiments/bandoneon/v107/prior/work/cfd/solver/bandoneon_v22_projection.py",
+      "git_blob_sha": "45bd185c2959cd93b9c7a30bd1a994c7937ba278"
+    },
+    {
+      "archive_path": "prior/work/cfd/solver/v71/combined.py",
+      "path": "experiments/bandoneon/v107/prior/work/cfd/solver/v71/combined.py",
+      "git_blob_sha": "3153eb97136d666e098b2dacb37064768c560041"
+    }
+  ],
+  "withheld_data": [
+    "matched_phases.csv",
+    "forced_torsion_diagnostic.csv",
+    "cycle_summary.csv",
+    "energy_summary.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

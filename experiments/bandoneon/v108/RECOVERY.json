@@ -1,0 +1,66 @@
+{
+  "version": "v108",
+  "original_archive": "v108_research.zip",
+  "original_archive_sha256": "0b2c5f46834bbc30cfd0b447426bc0d9366077de5cfe63f07860500c9cd26ac2",
+  "recovered": [
+    {
+      "archive_path": "analyze_planes.py",
+      "path": "experiments/bandoneon/v108/analyze_planes.py",
+      "git_blob_sha": "fb195e916cf306884c62086f63b6b728e8cef453"
+    },
+    {
+      "archive_path": "analyze.py",
+      "path": "experiments/bandoneon/v108/analyze.py",
+      "git_blob_sha": "c4ba604851ce226cb1d63fcf0602e3f30f25f810"
+    },
+    {
+      "archive_path": "pressure_sweep.py",
+      "path": "experiments/bandoneon/v108/pressure_sweep.py",
+      "git_blob_sha": "ec02ce1c1ed39fb2bccab6f82f57f1153a38513f"
+    },
+    {
+      "archive_path": "source_planes.py",
+      "path": "experiments/bandoneon/v108/source_planes.py",
+      "git_blob_sha": "4944804807e91fe655e93bd1d848fdacb2b21d47"
+    },
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v108/README.md",
+      "git_blob_sha": "63ecf0c80787516e26df0a67dd9762b454ee0fe5"
+    },
+    {
+      "archive_path": "prior/perturbation.py",
+      "path": "experiments/bandoneon/v108/prior/perturbation.py",
+      "git_blob_sha": "d53c94a9c4791e244182968b8d4b03e1bb0e0c68"
+    },
+    {
+      "archive_path": "prior/prior/work/conservative.py",
+      "path": "experiments/bandoneon/v108/prior/prior/work/conservative.py",
+      "git_blob_sha": "68eb8a67593b833faff39b0ab670e4bcffde9369"
+    },
+    {
+      "archive_path": "prior/prior/work/schur.py",
+      "path": "experiments/bandoneon/v108/prior/prior/work/schur.py",
+      "git_blob_sha": "631ed3a7ba1f6af87a904f36dd449fd4ea7ede34"
+    },
+    {
+      "archive_path": "prior/prior/work/cfd/solver/bandoneon_v22_projection.py",
+      "path": "experiments/bandoneon/v108/prior/prior/work/cfd/solver/bandoneon_v22_projection.py",
+      "git_blob_sha": "45bd185c2959cd93b9c7a30bd1a994c7937ba278"
+    },
+    {
+      "archive_path": "prior/prior/work/cfd/solver/v71/combined.py",
+      "path": "experiments/bandoneon/v108/prior/prior/work/cfd/solver/v71/combined.py",
+      "git_blob_sha": "3153eb97136d666e098b2dacb37064768c560041"
+    }
+  ],
+  "withheld_data": [
+    "third_cycle_summary.csv",
+    "plane_summary.csv",
+    "harmonics.csv",
+    "matched_phases.csv",
+    "summary.csv",
+    "plane_harmonics.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

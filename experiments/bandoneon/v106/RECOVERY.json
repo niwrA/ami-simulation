@@ -1,0 +1,101 @@
+{
+  "version": "v106",
+  "original_archive": "v106_research.zip",
+  "original_archive_sha256": "17126e8b6d8089662df0a1949f32a22ca8a05b791a63097a6958a96258cc7fbb",
+  "recovered": [
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v106/README.md",
+      "git_blob_sha": "79d78000241767714b8c37861dc97ce0d22c4634"
+    },
+    {
+      "archive_path": "work/conservative.py",
+      "path": "experiments/bandoneon/v106/work/conservative.py",
+      "git_blob_sha": "68eb8a67593b833faff39b0ab670e4bcffde9369"
+    },
+    {
+      "archive_path": "work/schur.py",
+      "path": "experiments/bandoneon/v106/work/schur.py",
+      "git_blob_sha": "631ed3a7ba1f6af87a904f36dd449fd4ea7ede34"
+    },
+    {
+      "archive_path": "work/schur_direct.py",
+      "path": "experiments/bandoneon/v106/work/schur_direct.py",
+      "git_blob_sha": "4c05b423ae58099626ec23b760805d8c362894eb"
+    },
+    {
+      "archive_path": "work/run_flux.py",
+      "path": "experiments/bandoneon/v106/work/run_flux.py",
+      "git_blob_sha": "54db751a4e098a36b6334dd7e26e74193619e0ab"
+    },
+    {
+      "archive_path": "work/verify_flux.py",
+      "path": "experiments/bandoneon/v106/work/verify_flux.py",
+      "git_blob_sha": "a0b18027b605dd5d6166ae0369191e5d3fa977f0"
+    },
+    {
+      "archive_path": "work/verify_mac.py",
+      "path": "experiments/bandoneon/v106/work/verify_mac.py",
+      "git_blob_sha": "386c720da58ac5ebd5f2877efe56fab7a923d7e7"
+    },
+    {
+      "archive_path": "work/verify_schur.py",
+      "path": "experiments/bandoneon/v106/work/verify_schur.py",
+      "git_blob_sha": "4eec6bd9556408d7588aab5b1cac2dda19a7c91e"
+    },
+    {
+      "archive_path": "work/verify_cache.py",
+      "path": "experiments/bandoneon/v106/work/verify_cache.py",
+      "git_blob_sha": "2e992f8fca6bfcef046659769a5a6a4e53fc396e"
+    },
+    {
+      "archive_path": "work/cavity.py",
+      "path": "experiments/bandoneon/v106/work/cavity.py",
+      "git_blob_sha": "cd5e891be089feef9eddc74160bf159357c8e49f"
+    },
+    {
+      "archive_path": "work/cfd/solver/bandoneon_v22_projection.py",
+      "path": "experiments/bandoneon/v106/work/cfd/solver/bandoneon_v22_projection.py",
+      "git_blob_sha": "45bd185c2959cd93b9c7a30bd1a994c7937ba278"
+    },
+    {
+      "archive_path": "work/cfd/solver/v71/combined.py",
+      "path": "experiments/bandoneon/v106/work/cfd/solver/v71/combined.py",
+      "git_blob_sha": "3153eb97136d666e098b2dacb37064768c560041"
+    }
+  ],
+  "withheld_data": [
+    "comparison.csv",
+    "mac_verification.csv",
+    "verification.csv",
+    "cache_verification.csv",
+    "schur_verification.csv",
+    "cavity_summary_32_1.csv",
+    "cavity_summary_64_1.csv",
+    "cavity_summary_64_0.csv",
+    "cavity_32_0.csv",
+    "cavity_32_1.csv",
+    "cavity_64_0.csv",
+    "cavity_64_1.csv",
+    "cavity_summary_32_0.csv",
+    "work/dx50_fluxdonor_s1/cycle10_summary.csv",
+    "work/dx50_fluxdonor_s1/cycle11_summary.csv",
+    "work/dx50_fluxdonor_s1/cycle12_summary.csv",
+    "work/dx50_fluxdonor_s1/cycle13_summary.csv",
+    "work/dx50_fluxdonor_s1/cycle8_summary.csv",
+    "work/dx50_fluxdonor_s1/cycle9_summary.csv",
+    "work/dx50_fluxlimited_s1/cycle10_summary.csv",
+    "work/dx50_fluxlimited_s1/cycle11_summary.csv",
+    "work/dx50_fluxlimited_s1/cycle12_summary.csv",
+    "work/dx50_fluxlimited_s1/cycle13_summary.csv",
+    "work/dx50_fluxlimited_s1/cycle14_summary.csv",
+    "work/dx50_fluxlimited_s1/cycle15_summary.csv",
+    "work/dx50_fluxlimited_s1/cycle16_summary.csv",
+    "work/dx50_fluxlimited_s1/cycle17_summary.csv",
+    "work/dx50_fluxlimited_s1/cycle8_summary.csv",
+    "work/dx50_fluxlimited_s1/cycle9_summary.csv",
+    "work/dx50_fluxlimited_s0.5/cycle8_summary.csv",
+    "work/dx25_fluxlimited_s1/cycle8_summary.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}
