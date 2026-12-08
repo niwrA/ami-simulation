@@ -1,0 +1,43 @@
+{
+  "version": "v98",
+  "original_archive": "v98_research.zip",
+  "original_archive_sha256": "829f389d2973d17e4649d0b2245d1d526ae429c08e8e73378044dd13cf69ac5b",
+  "recovered": [
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v98/README.md",
+      "git_blob_sha": "50d567cfcc970eed51b4978bc8e2f6c61ebe5201"
+    },
+    {
+      "archive_path": "make_kernel.py",
+      "path": "experiments/bandoneon/v98/make_kernel.py",
+      "git_blob_sha": "bd2799b3ebca343179360b316f41f0df21e652f2"
+    },
+    {
+      "archive_path": "local_kernel.py",
+      "path": "experiments/bandoneon/v98/local_kernel.py",
+      "git_blob_sha": "b6c8cdd54b02ecadcc8928ed1ed3320f5724cc53"
+    },
+    {
+      "archive_path": "geometry_kernel.py",
+      "path": "experiments/bandoneon/v98/geometry_kernel.py",
+      "git_blob_sha": "5ec16624647b6f16b9d1e51258b5790bd3b97702"
+    },
+    {
+      "archive_path": "experiment.py",
+      "path": "experiments/bandoneon/v98/experiment.py",
+      "git_blob_sha": "ea262d9b0f944dcb95f460a2f6e1b7f8f5ea988f"
+    },
+    {
+      "archive_path": "spatial_audit.py",
+      "path": "experiments/bandoneon/v98/spatial_audit.py",
+      "git_blob_sha": "4fc8be45eb5adbda5c7bb2fa170cccb09f601854"
+    }
+  ],
+  "withheld_data": [
+    "metrics.csv",
+    "spatial_source_audit.csv",
+    "harmonic_phase.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

@@ -1,0 +1,48 @@
+{
+  "version": "v97",
+  "original_archive": "v97_research.zip",
+  "original_archive_sha256": "74e2f9831ae98d2c0d11bdf09e627398d45004d5401596ef3d38c798c47ef829",
+  "recovered": [
+    {
+      "archive_path": "audit.py",
+      "path": "experiments/bandoneon/v97/audit.py",
+      "git_blob_sha": "2835ef57afcea1f308e24e704680924208f65997"
+    },
+    {
+      "archive_path": "coupled.py",
+      "path": "experiments/bandoneon/v97/coupled.py",
+      "git_blob_sha": "870bc20e08742f0ca276d7424b9dfe8051ae46db"
+    },
+    {
+      "archive_path": "shunt.py",
+      "path": "experiments/bandoneon/v97/shunt.py",
+      "git_blob_sha": "f696032c12cd356830599027180ce113145678a8"
+    },
+    {
+      "archive_path": "shunt_experiment.py",
+      "path": "experiments/bandoneon/v97/shunt_experiment.py",
+      "git_blob_sha": "8dd5e39f42460c90deacf9cdedf93aed183fc16a"
+    },
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v97/README.md",
+      "git_blob_sha": "b9e2315d893e173d1925a64c273faea40ad2686a"
+    },
+    {
+      "archive_path": "complete_metrics.py",
+      "path": "experiments/bandoneon/v97/complete_metrics.py",
+      "git_blob_sha": "c980e45aeb100c712b1bee4cf7398e7b82fffcef"
+    },
+    {
+      "archive_path": "experiment.py",
+      "path": "experiments/bandoneon/v97/experiment.py",
+      "git_blob_sha": "41124872ef659ba571d1537928f116d08e305fb7"
+    }
+  ],
+  "withheld_data": [
+    "shunt_metrics.csv",
+    "metrics.csv",
+    "waveform_audit.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

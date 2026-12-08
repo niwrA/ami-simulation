@@ -1,0 +1,66 @@
+{
+  "version": "v92",
+  "original_archive": "v92_research.zip",
+  "original_archive_sha256": "87628c52d56e99501b734d009a35d6ed4168100f7de3fea421f2a15b9cf65029",
+  "recovered": [
+    {
+      "archive_path": "experiments/bandoneon/v85/experiment.py",
+      "path": "experiments/bandoneon/v85/experiment.py",
+      "git_blob_sha": "c0ebe1fbb2d3112ddb0f3c558ca989b7e56855f6"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v85/valve_kernel.py",
+      "path": "experiments/bandoneon/v85/valve_kernel.py",
+      "git_blob_sha": "b916793de9a0e6d357362ff134dfa86cfbe1e82b"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v86/distributed.py",
+      "path": "experiments/bandoneon/v86/distributed.py",
+      "git_blob_sha": "1861f45bfe4279b082a23680c67f2b03116bd833"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v86/button_experiment.py",
+      "path": "experiments/bandoneon/v86/button_experiment.py",
+      "git_blob_sha": "aa27e4c7601e57310eced96e5d88d07c60481bb7"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v87/contact.py",
+      "path": "experiments/bandoneon/v87/contact.py",
+      "git_blob_sha": "1c6efffa5719145620a96f887310100e329eb04f"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v91/prescribed.py",
+      "path": "experiments/bandoneon/v91/prescribed.py",
+      "git_blob_sha": "7198b8401396478241fcf91654f11f51a85610de"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v91/acoustic_experiment.py",
+      "path": "experiments/bandoneon/v91/acoustic_experiment.py",
+      "git_blob_sha": "d81787b272f527924574d9d11b5bea76f60b72af"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v91/analyze_recording.py",
+      "path": "experiments/bandoneon/v91/analyze_recording.py",
+      "git_blob_sha": "c00ef84156f5db7742d361bf058c5750f4771526"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v92/README.md",
+      "path": "experiments/bandoneon/v92/README.md",
+      "git_blob_sha": "0d4e5e5d968d9cfae9f5d03dc67e87d161d6ff15"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v92/benchmark.py",
+      "path": "experiments/bandoneon/v92/benchmark.py",
+      "git_blob_sha": "3cb1b073665743d02e6f9c14cb3c805033172c14"
+    }
+  ],
+  "withheld_data": [
+    "experiments/bandoneon/v92/oblivion_geometry_checks.csv",
+    "experiments/bandoneon/v92/scale_metrics.csv",
+    "experiments/bandoneon/v92/aperture_metrics.csv",
+    "experiments/bandoneon/v92/long_aperture_metrics.csv",
+    "experiments/bandoneon/v92/frozen_aperture_metrics.csv",
+    "experiments/bandoneon/v92/nonharmonic_peaks.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}
