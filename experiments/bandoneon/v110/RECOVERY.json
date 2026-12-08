@@ -1,0 +1,42 @@
+{
+  "version": "v110",
+  "original_archive": "v110_research.zip",
+  "original_archive_sha256": "ac550bd8a6c4a6b8a2e4b77902c4e6584a34ecfa0b1e208a1e8258252b622fb8",
+  "recovered": [
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v110/README.md",
+      "git_blob_sha": "51fde33adaf0cbb6ff45b4813271da59214d0cdf"
+    },
+    {
+      "archive_path": "evolve.py",
+      "path": "experiments/bandoneon/v110/evolve.py",
+      "git_blob_sha": "2d9f2da17809997bd55a558655f5a90463131aa8"
+    },
+    {
+      "archive_path": "geometry_kernel.py",
+      "path": "experiments/bandoneon/v110/geometry_kernel.py",
+      "git_blob_sha": "5ec16624647b6f16b9d1e51258b5790bd3b97702"
+    },
+    {
+      "archive_path": "validate.py",
+      "path": "experiments/bandoneon/v110/validate.py",
+      "git_blob_sha": "e17b2ac8d3170d61e403d1024aa6b518921719a0"
+    },
+    {
+      "archive_path": "audio_audit.py",
+      "path": "experiments/bandoneon/v110/audio_audit.py",
+      "git_blob_sha": "ddffe2441db076c4c11e11f3254e27f6c233bc08"
+    },
+    {
+      "archive_path": "selected.json",
+      "path": "experiments/bandoneon/v110/selected.json",
+      "git_blob_sha": "c7a68700611a0cf899420d0006cafe65ee8ac13a"
+    }
+  ],
+  "withheld_data": [
+    "population.csv",
+    "audio_validation.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

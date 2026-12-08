@@ -1,0 +1,40 @@
+{
+  "version": "v100",
+  "original_archive": "v100_research.zip",
+  "original_archive_sha256": "e2431d4bd04cb60e25f0655fd6f256509f365f2f1e41dc8c6ae87cd2b6a15d7a",
+  "recovered": [
+    {
+      "archive_path": "audit.py",
+      "path": "experiments/bandoneon/v100/audit.py",
+      "git_blob_sha": "871df2caf7b8cfeac479be829d528d59a44cf97b"
+    },
+    {
+      "archive_path": "cfd_pressure.py",
+      "path": "experiments/bandoneon/v100/cfd_pressure.py",
+      "git_blob_sha": "29a770a8dd81eab9897c28fce9edebe220de086f"
+    },
+    {
+      "archive_path": "reciprocal.py",
+      "path": "experiments/bandoneon/v100/reciprocal.py",
+      "git_blob_sha": "6c7995cf63478f9c9a529d2c38f2432282d0bc44"
+    },
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v100/README.md",
+      "git_blob_sha": "14b97e9fa0ba422599f5c653bba0fd83a2746535"
+    }
+  ],
+  "withheld_data": [
+    "axial_audit.csv",
+    "axial_cfd_reference.csv",
+    "cfd_0Pa.csv",
+    "cfd_200Pa.csv",
+    "cfd_500Pa.csv",
+    "cfd_800Pa.csv",
+    "cfd_reference.csv",
+    "local_results.csv",
+    "pressure_audit.csv",
+    "pressure_comparison.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

@@ -1,0 +1,31 @@
+{
+  "version": "v101",
+  "original_archive": "v101_research.zip",
+  "original_archive_sha256": "ed1d9d1ab704438aa2b076863054cbe0d7cf6cac7544429fbe03df0ba367684c",
+  "recovered": [
+    {
+      "archive_path": "force_budget.py",
+      "path": "experiments/bandoneon/v101/force_budget.py",
+      "git_blob_sha": "e51cfcf0d4f133cdcd01f18ff74ee4e1675dce83"
+    },
+    {
+      "archive_path": "analyze.py",
+      "path": "experiments/bandoneon/v101/analyze.py",
+      "git_blob_sha": "5d5508ff9075ca31a307c06d17d7fef5b2fb271f"
+    },
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v101/README.md",
+      "git_blob_sha": "5c4d2b68aa1fa37c2491166e45d3115b0eb05f88"
+    }
+  ],
+  "withheld_data": [
+    "completed_runs.csv",
+    "phase_work.csv",
+    "dx100_p0_s1_summary.csv",
+    "dx100_p800_s1_summary.csv",
+    "dx50_p800_s1_summary.csv",
+    "probes/dx100_p800_s1_summary.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

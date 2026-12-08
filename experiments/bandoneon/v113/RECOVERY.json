@@ -1,0 +1,115 @@
+{
+  "version": "v113",
+  "original_archive": "v113_research.zip",
+  "original_archive_sha256": "0ff998f62222e6eaacb428ebf8e713d1d647603efc7b3b0dabc048fa13d36336",
+  "recovered": [
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v113/README.md",
+      "git_blob_sha": "0058cccc2044671362665c53973a63845c18fa8d"
+    },
+    {
+      "archive_path": "V111_README.md",
+      "path": "experiments/bandoneon/v113/V111_README.md",
+      "git_blob_sha": "c372f1c909350240eb61455de0dcffee9f3f0bfe"
+    },
+    {
+      "archive_path": "archived_founders.json",
+      "path": "experiments/bandoneon/v113/archived_founders.json",
+      "git_blob_sha": "a82925b9ff51157a5ba1a570b7d06ad939a3f19a"
+    },
+    {
+      "archive_path": "evolve.py",
+      "path": "experiments/bandoneon/v113/evolve.py",
+      "git_blob_sha": "8cced3feb7c515fc8a2d3b03f12357f55d21e178"
+    },
+    {
+      "archive_path": "family_recovery.py",
+      "path": "experiments/bandoneon/v113/family_recovery.py",
+      "git_blob_sha": "9767b635c4dbb302aa044c166876631e45ac1d55"
+    },
+    {
+      "archive_path": "final_audit.py",
+      "path": "experiments/bandoneon/v113/final_audit.py",
+      "git_blob_sha": "27429aa76f7fb0be54cdab17cc8c0499c82ff52e"
+    },
+    {
+      "archive_path": "geometry_kernel.py",
+      "path": "experiments/bandoneon/v113/geometry_kernel.py",
+      "git_blob_sha": "5ec16624647b6f16b9d1e51258b5790bd3b97702"
+    },
+    {
+      "archive_path": "gesture_calibration.py",
+      "path": "experiments/bandoneon/v113/gesture_calibration.py",
+      "git_blob_sha": "51305353ac768efc76388866c36e40cf796b8490"
+    },
+    {
+      "archive_path": "group_calibration.py",
+      "path": "experiments/bandoneon/v113/group_calibration.py",
+      "git_blob_sha": "0ebc95ad624cfbe9eceb4a1fd79b03fcffde06e3"
+    },
+    {
+      "archive_path": "history_trial.py",
+      "path": "experiments/bandoneon/v113/history_trial.py",
+      "git_blob_sha": "a4a16fea19d2b56389c6fac1335bff4bef7c9206"
+    },
+    {
+      "archive_path": "recording_calibration.py",
+      "path": "experiments/bandoneon/v113/recording_calibration.py",
+      "git_blob_sha": "e4b2aae9c37b26ae369ae2c434496d1a4947f6bc"
+    },
+    {
+      "archive_path": "selected.json",
+      "path": "experiments/bandoneon/v113/selected.json",
+      "git_blob_sha": "c7a68700611a0cf899420d0006cafe65ee8ac13a"
+    }
+  ],
+  "withheld_data": [
+    "direct_full_rate.json",
+    "family_recovery.json",
+    "founder_summary.csv",
+    "full_0.json",
+    "full_1.json",
+    "full_2.json",
+    "gesture_bank.json",
+    "group_results.json",
+    "history_scores.csv",
+    "history_windows.csv",
+    "pitch_gated.json",
+    "population_v111.json",
+    "reference_windows.csv",
+    "renders/0_650to350_96000_38.json",
+    "renders/0_800to350_96000_38.json",
+    "renders/0_800to500_96000_38.json",
+    "renders/0_constant350_96000_38.json",
+    "renders/0_constant500_96000_38.json",
+    "renders/0_constant800_96000_38.json",
+    "renders/1_650to350_96000_38.json",
+    "renders/1_800to200_192000_38.json",
+    "renders/1_800to350_192000_38.json",
+    "renders/1_800to350_96000_38.json",
+    "renders/1_800to500_192000_38.json",
+    "renders/1_800to500_96000_38.json",
+    "renders/1_constant200_192000_38.json",
+    "renders/1_constant350_192000_38.json",
+    "renders/1_constant350_96000_38.json",
+    "renders/1_constant500_192000_38.json",
+    "renders/1_constant500_96000_38.json",
+    "renders/1_constant800_96000_38.json",
+    "renders/2_650to350_96000_38.json",
+    "renders/2_800to200_192000_38.json",
+    "renders/2_800to350_192000_38.json",
+    "renders/2_800to350_96000_38.json",
+    "renders/2_800to500_192000_38.json",
+    "renders/2_800to500_96000_38.json",
+    "renders/2_constant200_192000_38.json",
+    "renders/2_constant350_192000_38.json",
+    "renders/2_constant350_96000_38.json",
+    "renders/2_constant500_192000_38.json",
+    "renders/2_constant500_96000_38.json",
+    "renders/2_constant800_96000_38.json",
+    "sensitivity.json",
+    "synthetic_recovery.json"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

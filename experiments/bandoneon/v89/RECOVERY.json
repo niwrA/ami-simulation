@@ -1,0 +1,49 @@
+{
+  "version": "v89",
+  "original_archive": "v89_research.zip",
+  "original_archive_sha256": "05b1d824010356b614ccc956b3470e18e8100c44c68a432e182ff8ba889fc420",
+  "recovered": [
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v89/README.md",
+      "git_blob_sha": "9d7a5ac33a6202bb283949bc93a316e60275bb8f"
+    },
+    {
+      "archive_path": "geometry.json",
+      "path": "experiments/bandoneon/v89/geometry.json",
+      "git_blob_sha": "89f1f226d0e9d43eeec631a9ecf45e8d1ecc24cf"
+    },
+    {
+      "archive_path": "stability.py",
+      "path": "experiments/bandoneon/v89/stability.py",
+      "git_blob_sha": "4b3f7fc1f176e06b6ac5c85cfef2aaebfc414c5b"
+    },
+    {
+      "archive_path": "transport.py",
+      "path": "experiments/bandoneon/v89/transport.py",
+      "git_blob_sha": "f6004de691501b4fb4c2694ba09259dcf24cf5b8"
+    },
+    {
+      "archive_path": "threshold.py",
+      "path": "experiments/bandoneon/v89/threshold.py",
+      "git_blob_sha": "97f398cff10e4be54ec5005785b81a8300c5a746"
+    },
+    {
+      "archive_path": "verify_growth.py",
+      "path": "experiments/bandoneon/v89/verify_growth.py",
+      "git_blob_sha": "063c7431bb3fbd6c0a227ded132c9ca554017293"
+    }
+  ],
+  "withheld_data": [
+    "stability.csv",
+    "transport.csv",
+    "damping_thresholds.csv",
+    "verified_growth.csv",
+    "growth_traces.csv",
+    "failed_equilibria.json",
+    "perturbations.json",
+    "transport_perturbation.json",
+    "growing_perturbation.json"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

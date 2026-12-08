@@ -1,0 +1,43 @@
+{
+  "version": "v87",
+  "original_archive": "v87_research.zip",
+  "original_archive_sha256": "f1266135348345cdbcd1fbf8083171a1ce5ec95b9db99254d3762f7dfb0fed4c",
+  "recovered": [
+    {
+      "archive_path": "experiments/bandoneon/v86/README.md",
+      "path": "experiments/bandoneon/v86/README.md",
+      "git_blob_sha": "2f184c6b11a603be2968434312703eb02b76de7c"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v86/button_experiment.py",
+      "path": "experiments/bandoneon/v86/button_experiment.py",
+      "git_blob_sha": "aa27e4c7601e57310eced96e5d88d07c60481bb7"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v86/distributed.py",
+      "path": "experiments/bandoneon/v86/distributed.py",
+      "git_blob_sha": "1861f45bfe4279b082a23680c67f2b03116bd833"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v87/README.md",
+      "path": "experiments/bandoneon/v87/README.md",
+      "git_blob_sha": "c696c4d17620e5be4d5aed694de976e0f8604a4f"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v87/contact.py",
+      "path": "experiments/bandoneon/v87/contact.py",
+      "git_blob_sha": "1c6efffa5719145620a96f887310100e329eb04f"
+    },
+    {
+      "archive_path": "experiments/bandoneon/v87/test_contact.py",
+      "path": "experiments/bandoneon/v87/test_contact.py",
+      "git_blob_sha": "253cec4e56e7a14bd0368b9a0035cdb980bec984"
+    }
+  ],
+  "withheld_data": [
+    "experiments/bandoneon/v86/metrics.csv",
+    "experiments/bandoneon/v87/metrics.csv",
+    "experiments/bandoneon/v87/verification.json"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

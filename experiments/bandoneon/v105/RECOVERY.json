@@ -1,0 +1,68 @@
+{
+  "version": "v105",
+  "original_archive": "v105_research.zip",
+  "original_archive_sha256": "bc4b72409c81c1d6de434ecdd88ab69e61f91a03ba035976eaa7ff90d1f3492c",
+  "recovered": [
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v105/README.md",
+      "git_blob_sha": "8151d47924b7d23aa125ca4231d6cb19c6b49f87"
+    },
+    {
+      "archive_path": "v104_README.md",
+      "path": "experiments/bandoneon/v105/v104_README.md",
+      "git_blob_sha": "5588afb2f7e949e6b25f225b0f899df702832e4a"
+    },
+    {
+      "archive_path": "original_solver.py",
+      "path": "experiments/bandoneon/v105/original_solver.py",
+      "git_blob_sha": "f7bdd2a56ad5e179dce14aca5141bc927ba18e35"
+    },
+    {
+      "archive_path": "setup_comparison.py",
+      "path": "experiments/bandoneon/v105/setup_comparison.py",
+      "git_blob_sha": "b1c3c7b732ce34e9176c65106f4f543048459d4b"
+    },
+    {
+      "archive_path": "transport_comparison.py",
+      "path": "experiments/bandoneon/v105/transport_comparison.py",
+      "git_blob_sha": "0f482175bafc7e64661f0b958599fe49327cc87a"
+    },
+    {
+      "archive_path": "verify_transport.py",
+      "path": "experiments/bandoneon/v105/verify_transport.py",
+      "git_blob_sha": "9899b7cb63be514d963d64d4d6bf14822b8607d2"
+    },
+    {
+      "archive_path": "analyze_transport.py",
+      "path": "experiments/bandoneon/v105/analyze_transport.py",
+      "git_blob_sha": "718e69e580d6e6267bf1ab933986749e11bd0928"
+    },
+    {
+      "archive_path": "field_plot.py",
+      "path": "experiments/bandoneon/v105/field_plot.py",
+      "git_blob_sha": "a697328896a69ac8a80e17567157db8c49fba8d5"
+    },
+    {
+      "archive_path": "cfd/solver/bandoneon_v22_projection.py",
+      "path": "experiments/bandoneon/v105/cfd/solver/bandoneon_v22_projection.py",
+      "git_blob_sha": "45bd185c2959cd93b9c7a30bd1a994c7937ba278"
+    },
+    {
+      "archive_path": "cfd/solver/v71/combined.py",
+      "path": "experiments/bandoneon/v105/cfd/solver/v71/combined.py",
+      "git_blob_sha": "3153eb97136d666e098b2dacb37064768c560041"
+    }
+  ],
+  "withheld_data": [
+    "convection_summary.csv",
+    "comparison.csv",
+    "phase_comparison.csv",
+    "early_phase_comparison.csv",
+    "stencil_verification.csv",
+    "dx50_limited_s1/cycle8_summary.csv",
+    "dx50_limited_s1/cycle9_summary.csv",
+    "dx50_donor_s1/cycle8_summary.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

@@ -1,0 +1,44 @@
+{
+  "version": "v95",
+  "original_archive": "v95_research.zip",
+  "original_archive_sha256": "4349259ee491821abc474072ee7f77a8ec943055f2346fd9014cce4df24fc1ae",
+  "recovered": [
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v95/README.md",
+      "git_blob_sha": "c5bab1f5f8b654660421f9a5d0c6d3423336b266"
+    },
+    {
+      "archive_path": "experiment.py",
+      "path": "experiments/bandoneon/v95/experiment.py",
+      "git_blob_sha": "de6093a297454da9fbc170775077291269f0c25b"
+    },
+    {
+      "archive_path": "geometry_kernel.py",
+      "path": "experiments/bandoneon/v95/geometry_kernel.py",
+      "git_blob_sha": "5ec16624647b6f16b9d1e51258b5790bd3b97702"
+    },
+    {
+      "archive_path": "refine.py",
+      "path": "experiments/bandoneon/v95/refine.py",
+      "git_blob_sha": "a617479322e34dc9c7849aca2b4d11962ade2c10"
+    },
+    {
+      "archive_path": "source_audit.py",
+      "path": "experiments/bandoneon/v95/source_audit.py",
+      "git_blob_sha": "ab0dfc76726f6fb5a742eae253e3dafdbbc3cb68"
+    },
+    {
+      "archive_path": "package.py",
+      "path": "experiments/bandoneon/v95/package.py",
+      "git_blob_sha": "55a5173e468bb691afd1e23f98dbf5c4e4c9cae2"
+    }
+  ],
+  "withheld_data": [
+    "all_metrics.csv",
+    "summary.csv",
+    "real_reanalysis.csv",
+    "source_audit.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

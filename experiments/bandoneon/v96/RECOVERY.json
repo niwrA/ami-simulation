@@ -1,0 +1,43 @@
+{
+  "version": "v96",
+  "original_archive": "v96_research.zip",
+  "original_archive_sha256": "482c071fc06d448c0e5f79afce583a620b0426cccefa9f4712f8f2867abde2f0",
+  "recovered": [
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v96/README.md",
+      "git_blob_sha": "aa6385d124744821c7d11bcd230aa5681d17db51"
+    },
+    {
+      "archive_path": "load_audit.py",
+      "path": "experiments/bandoneon/v96/load_audit.py",
+      "git_blob_sha": "dd88cb818e6882b6e90923ea71bc50fa5061be67"
+    },
+    {
+      "archive_path": "transmission.py",
+      "path": "experiments/bandoneon/v96/transmission.py",
+      "git_blob_sha": "7379a2815559553f801b8b9da95ecc5c35eb5fe5"
+    },
+    {
+      "archive_path": "two_cavities.py",
+      "path": "experiments/bandoneon/v96/two_cavities.py",
+      "git_blob_sha": "eb92ea8141de41eb802f244e3f2ea8443bbfe173"
+    },
+    {
+      "archive_path": "verify.py",
+      "path": "experiments/bandoneon/v96/verify.py",
+      "git_blob_sha": "9943ca837c2b98ec97a464fbe328649697deb9cc"
+    }
+  ],
+  "withheld_data": [
+    "channel_variation.csv",
+    "fixed_geometry.csv",
+    "load_audit.csv",
+    "render_verification.csv",
+    "single_cavity_heldout.csv",
+    "transfer_summary.csv",
+    "two_cavity_fixed.csv",
+    "two_cavity_summary.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

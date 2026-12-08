@@ -1,0 +1,23 @@
+# v0.93 — Articulation audit and reverse-direction seated leather path
+
+Continues v92, preserving the original playable instrument, gain, reed tuning and approved Oblivion benchmark. No new real audio available. No remote commit made in this turn.
+
+## Articulation
+Approximate pitch-band half-level timing from v92 Oblivion (29 reconstructed events, supported pressure). Causal complex demodulation at nominal fundamental and octave, second-order 25 Hz lowpass, half of within-event 90th percentile. Median flexible-minus-legacy +11.17 ms for 18 events shorter than .4 s. Overlapping neighbouring harmonics and note-specific normalization bias onset estimates (several zero-time detections); not isolated note attack measurements. User's perceived regularity not confirmed as faster onset.
+Independent v92 ladder audit uses 5 ms causal RMS, half of .35-.55 s reference RMS from the .74 s key-aligned clips, excludes reference RMS <1e-4; 38 matched audible pairs. Median flexible-minus-legacy attack changes: left200 -0.17 ms (10), left800 +.73 ms (13), right800 +15.40 ms (13); right200 only two pairs and one outlier, not meaningful. Release-relative energy in .60-.66s window changes by median +31.12 dB left200, +2.73 dB left800, -1.28 dB right800; normalization particularly sensitive to weak/growing soft notes, not a standardized release or articulation metric. Attack and release audits reproducible via included scripts using v92 archive and local reconstructed performance inputs.
+
+## Reverse path
+Experimental branch in parallel between existing upstream/downstream pressure nodes of v87. Reverse-direction steel reed held stationary at approximate slot leakage area 2*L*mean_side_gap+W*end_gap. Closing leather first mode from active flap geometry proxy, provisional 200 um free rest lift, contact at zero, residual equivalent perimeter gap 1/5/20 um; no actual reverse-port geometry or measured leakage. One intermediate volume .125 cm3 per reverse branch, implicit scalar pressure/flow solve with quadratic losses and fluid inertia, reciprocal pressure-closing force and swept volume term. Outer chamber exchange remains one step lagged, legacy active-reed solver unchanged. Gap is equivalent leakage area, not resolved crack geometry; no local edge peeling, torsion, seat compliance, turbulent radiation or independent reverse reed vibration. Existing v87 acoustic formula uses total downstream volume flow and active reed momentum only, not a separately calibrated reverse-jet source. No prescribed audio noise.
+
+Disabled branch: first 16 output arrays exactly equal to v87 in 10,000-step test. 26 runs: left C3, right G4, right C6, 200/500/800 Pa, branch off/dynamic 5 um; 1/20 um sensitivities at C3/G4 800; two seated rigid controls and two 384 kHz refinements. 1.35s runs, .72-1.08s diagnostics. All dynamic reverse flaps fully seated throughout late window, no reverse lift RMS; local closing pressure remains positive. Leakage fraction at 800 Pa for C3/G4 = .595/.944% (1 um), 2.898/4.537% (5 um), 10.326/15.488% (20 um). C6 at low pressure still fails to develop note; no inference from weak spectral estimates. For 5 um cases at 800 Pa small level reductions, no meaningful additional sustained modulation. Fixed seated controls nearly identical steady behavior. Active C3 flap reaches up to .210 length ratio during loud trials, beyond conservative .2 linear deformation guideline; treat results as qualitative. Worst reverse mechanical step balance 9.27e-22 J; worst active pressure residual 9.10e-13 Pa; these do not establish global energy conservation or measured accuracy. No demonstrated reverse flap flutter. Standalone G4 800Pa reproduced audio sample-for-sample. Listening WAVs: off then dynamic for each pressure 200,500,800, original common gain, .25s after each clip plus .5s after each pair. 
+
+Next: local partially seated edge, distributed contact and pressure-dependent leakage channels; resolve local jet force/phase and effective resistance rather than increasing global flap motion or artificially adding noise. Need measured valve geometry/material and real recordings to establish physical relevance.
+
+## Reproduce
+From repo with v85-v87 and v93 sources:
+    OPENBLAS_NUM_THREADS=1 python experiments/bandoneon/v93/reverse_experiment.py --out results
+For v92 ladder audit:
+    python ladder_analysis.py --archive /path/to/v92_research.zip --out results
+For Oblivion audit:
+    python attack_analysis.py --events /path/to/reconstructed_events.csv --audio-dir /path/to/v92/WAVs --out results
+Full driver not rerun; all cases executed in notebook; one exact standalone reverse case repeated. Private reconstructed performance input not included.
