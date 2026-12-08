@@ -1,0 +1,35 @@
+{
+  "source": "v69 C_reference resolved instrument inventory; dimensions only; no measured specimen",
+  "model_pairs": {
+    "left:48": {
+      "length_m": [
+        0.03956000088170048,
+        0.027973144111077822
+      ],
+      "width_m": [
+        0.0045,
+        0.0038
+      ]
+    },
+    "right:67": {
+      "length_m": [
+        0.021426182411663056,
+        0.015150598878226883
+      ],
+      "width_m": [
+        0.003,
+        0.003
+      ]
+    },
+    "right:84": {
+      "length_m": [
+        0.013113397250244024,
+        0.009272572120040574
+      ],
+      "width_m": [
+        0.003,
+        0.003
+      ]
+    }
+  }
+}

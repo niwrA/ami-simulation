@@ -1,0 +1,40 @@
+{
+  "version": "v90",
+  "original_archive": "v90_research.zip",
+  "original_archive_sha256": "458e6d1f28f74fe0e720a32ed7d69895d4e0bc137a567d22c185fa95bcfa167e",
+  "recovered": [
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v90/README.md",
+      "git_blob_sha": "596b07699b8ccdafefb7a0a247c13fd20418affb"
+    },
+    {
+      "archive_path": "nonlinear.py",
+      "path": "experiments/bandoneon/v90/nonlinear.py",
+      "git_blob_sha": "93a49911c318092cf660e34cf70e2b084a1f1020"
+    },
+    {
+      "archive_path": "stability.py",
+      "path": "experiments/bandoneon/v90/stability.py",
+      "git_blob_sha": "4b3f7fc1f176e06b6ac5c85cfef2aaebfc414c5b"
+    },
+    {
+      "archive_path": "transport.py",
+      "path": "experiments/bandoneon/v90/transport.py",
+      "git_blob_sha": "f6004de691501b4fb4c2694ba09259dcf24cf5b8"
+    },
+    {
+      "archive_path": "geometry.json",
+      "path": "experiments/bandoneon/v90/geometry.json",
+      "git_blob_sha": "89f1f226d0e9d43eeec631a9ecf45e8d1ecc24cf"
+    }
+  ],
+  "withheld_data": [
+    "damping_thresholds.csv",
+    "pressure_map.csv",
+    "aperture_sensitivity.csv",
+    "nonlinear_summary.csv",
+    "smooth_verification.json"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}
