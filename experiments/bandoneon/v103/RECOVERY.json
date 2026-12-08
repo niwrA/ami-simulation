@@ -1,0 +1,44 @@
+{
+  "version": "v103",
+  "original_archive": "v103_research.zip",
+  "original_archive_sha256": "91e1a514735654eb9f3be613e148aeb03b37f16e68a340d614021c4acccdbb07",
+  "recovered": [
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v103/README.md",
+      "git_blob_sha": "6c108d6dde444c6608c5cc337fed87b75296ffb7"
+    },
+    {
+      "archive_path": "dual.py",
+      "path": "experiments/bandoneon/v103/dual.py",
+      "git_blob_sha": "338dad0c36251f14ae4b50bb983b1af7d65c1753"
+    },
+    {
+      "archive_path": "forced_flow.py",
+      "path": "experiments/bandoneon/v103/forced_flow.py",
+      "git_blob_sha": "b50749e6e96653419217c3ab8eddce32f4f0c9e3"
+    },
+    {
+      "archive_path": "reciprocal.py",
+      "path": "experiments/bandoneon/v103/reciprocal.py",
+      "git_blob_sha": "6c7995cf63478f9c9a529d2c38f2432282d0bc44"
+    },
+    {
+      "archive_path": "stepped.py",
+      "path": "experiments/bandoneon/v103/stepped.py",
+      "git_blob_sha": "e7db394d38e910536d07ba4a3f3175efc9294143"
+    }
+  ],
+  "withheld_data": [
+    "forced_flow.csv",
+    "harmonic_comparison.csv",
+    "metrics.csv",
+    "probe_fit.csv",
+    "reference/archived_pressure_comparison.csv",
+    "stepped_harmonics.csv",
+    "stepped_metrics.csv",
+    "stepped_pressure.csv",
+    "stepped_probes.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

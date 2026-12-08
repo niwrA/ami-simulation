@@ -1,0 +1,98 @@
+{
+  "version": "v104",
+  "original_archive": "v104_research.zip",
+  "original_archive_sha256": "43ae1911d339e8c6f6f616175fc51375c3a4beaeb507f2bcf98d52e4c2799dcd",
+  "recovered": [
+    {
+      "archive_path": "potential_convective.py",
+      "path": "experiments/bandoneon/v104/potential_convective.py",
+      "git_blob_sha": "378c9298eb6e4c35e8aec865b86ee28b7a58d75a"
+    },
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v104/README.md",
+      "git_blob_sha": "5588afb2f7e949e6b25f225b0f899df702832e4a"
+    },
+    {
+      "archive_path": "convection_budget.py",
+      "path": "experiments/bandoneon/v104/convection_budget.py",
+      "git_blob_sha": "a05b89f37b728ff5d69e624042d8da56bac05236"
+    },
+    {
+      "archive_path": "momentum_budget.py",
+      "path": "experiments/bandoneon/v104/momentum_budget.py",
+      "git_blob_sha": "8fa6c6a56e435e4990116860d916defef5773423"
+    },
+    {
+      "archive_path": "prior/README.md",
+      "path": "experiments/bandoneon/v104/prior/README.md",
+      "git_blob_sha": "6c108d6dde444c6608c5cc337fed87b75296ffb7"
+    },
+    {
+      "archive_path": "prior/reciprocal.py",
+      "path": "experiments/bandoneon/v104/prior/reciprocal.py",
+      "git_blob_sha": "6c7995cf63478f9c9a529d2c38f2432282d0bc44"
+    },
+    {
+      "archive_path": "prior/stepped.py",
+      "path": "experiments/bandoneon/v104/prior/stepped.py",
+      "git_blob_sha": "e7db394d38e910536d07ba4a3f3175efc9294143"
+    },
+    {
+      "archive_path": "prior/dual.py",
+      "path": "experiments/bandoneon/v104/prior/dual.py",
+      "git_blob_sha": "338dad0c36251f14ae4b50bb983b1af7d65c1753"
+    },
+    {
+      "archive_path": "prior/forced_flow.py",
+      "path": "experiments/bandoneon/v104/prior/forced_flow.py",
+      "git_blob_sha": "b50749e6e96653419217c3ab8eddce32f4f0c9e3"
+    },
+    {
+      "archive_path": "cfd/analyze.py",
+      "path": "experiments/bandoneon/v104/cfd/analyze.py",
+      "git_blob_sha": "b05f91a219e1d110d992ac3e3e22f07bd81e4436"
+    },
+    {
+      "archive_path": "cfd/README.md",
+      "path": "experiments/bandoneon/v104/cfd/README.md",
+      "git_blob_sha": "ff23dc5d216739f7599d772eab54f790bf53d154"
+    },
+    {
+      "archive_path": "cfd/force_budget.py",
+      "path": "experiments/bandoneon/v104/cfd/force_budget.py",
+      "git_blob_sha": "d6ace8d0ca6c711ef132b4b0494a85cfb52f96a2"
+    },
+    {
+      "archive_path": "cfd/solver/bandoneon_v22_projection.py",
+      "path": "experiments/bandoneon/v104/cfd/solver/bandoneon_v22_projection.py",
+      "git_blob_sha": "f7bdd2a56ad5e179dce14aca5141bc927ba18e35"
+    },
+    {
+      "archive_path": "cfd/solver/v71/combined.py",
+      "path": "experiments/bandoneon/v104/cfd/solver/v71/combined.py",
+      "git_blob_sha": "3153eb97136d666e098b2dacb37064768c560041"
+    }
+  ],
+  "withheld_data": [
+    "convection_summary.csv",
+    "potential_comparison.csv",
+    "momentum_summary.csv",
+    "prior/stepped_pressure.csv",
+    "prior/probe_fit.csv",
+    "prior/forced_flow.csv",
+    "prior/harmonic_comparison.csv",
+    "prior/metrics.csv",
+    "prior/stepped_metrics.csv",
+    "prior/stepped_probes.csv",
+    "prior/stepped_harmonics.csv",
+    "cfd/matched_probes.csv",
+    "cfd/phase_work.csv",
+    "cfd/cycles.csv",
+    "cfd/harmonics.csv",
+    "cfd/fine/dx50_p800_s1_summary.csv",
+    "cfd/coarse/dx100_p800_s1_summary.csv",
+    "prior/reference/archived_pressure_comparison.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}

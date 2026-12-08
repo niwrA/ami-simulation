@@ -1,0 +1,62 @@
+{
+  "version": "v99",
+  "original_archive": "v99_research.zip",
+  "original_archive_sha256": "633b0bc36a3a4f51996e78093c776017fd4f1d93f64ff848b8cb7693022b95d7",
+  "recovered": [
+    {
+      "archive_path": "README.md",
+      "path": "experiments/bandoneon/v99/README.md",
+      "git_blob_sha": "1464303f9e58ed86bdd806568d33a4b4f82ee77e"
+    },
+    {
+      "archive_path": "make_kernel.py",
+      "path": "experiments/bandoneon/v99/make_kernel.py",
+      "git_blob_sha": "58ff3456735166df046a7db6e7d62706da059231"
+    },
+    {
+      "archive_path": "local_kernel.py",
+      "path": "experiments/bandoneon/v99/local_kernel.py",
+      "git_blob_sha": "b6c8cdd54b02ecadcc8928ed1ed3320f5724cc53"
+    },
+    {
+      "archive_path": "geometry_kernel.py",
+      "path": "experiments/bandoneon/v99/geometry_kernel.py",
+      "git_blob_sha": "5ec16624647b6f16b9d1e51258b5790bd3b97702"
+    },
+    {
+      "archive_path": "pressure_kernel.py",
+      "path": "experiments/bandoneon/v99/pressure_kernel.py",
+      "git_blob_sha": "307f563d87eea5a5b3f5386ebb30fddf3da9a23f"
+    },
+    {
+      "archive_path": "pressure_experiment.py",
+      "path": "experiments/bandoneon/v99/pressure_experiment.py",
+      "git_blob_sha": "b80531fa6f036e667c5ceed11570ddfc2ec02cef"
+    },
+    {
+      "archive_path": "complete_and_package.py",
+      "path": "experiments/bandoneon/v99/complete_and_package.py",
+      "git_blob_sha": "67236d4de4300e7a71b72fb929f8af98c280e8e2"
+    },
+    {
+      "archive_path": "strip_check.py",
+      "path": "experiments/bandoneon/v99/strip_check.py",
+      "git_blob_sha": "10f836f407e61ad69f999c0097773456ee8e5484"
+    },
+    {
+      "archive_path": "axial_check.py",
+      "path": "experiments/bandoneon/v99/axial_check.py",
+      "git_blob_sha": "edd290d526632aa7be7065a66749a3fd0a8f8fff"
+    }
+  ],
+  "withheld_data": [
+    "metrics.csv",
+    "cfd_reference.csv",
+    "axial_cfd_reference.csv",
+    "strip_harmonics.csv",
+    "strip_summary.csv",
+    "matched_strip_summary.csv",
+    "axial_force_comparison.csv"
+  ],
+  "notes": "Recovered research source and documentation, not original historical commit. Omitted data remain in original archive; binary checkpoints and recordings not published."
+}
