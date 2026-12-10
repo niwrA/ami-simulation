@@ -1,0 +1,21 @@
+{
+  "case": "C_valve",
+  "fs": 96000,
+  "seconds": 12.649999999999999,
+  "notes": 13,
+  "events": 34,
+  "scored": 34,
+  "passed": 34,
+  "peak": 0.17968372570993227,
+  "rms_dbfs": -32.51289346416864,
+  "max_block_array_bytes": 73152000,
+  "estimated_monolithic_bytes": 3701491200,
+  "retained_diag_bytes": 35217600,
+  "raw_source_disk_bytes": 252595200,
+  "inlet_liters": 13.130218962684154,
+  "max_mass_residual": 3.46011685015829e-13,
+  "max_bellows_energy_residual": 1.884428079074532e-15,
+  "max_valve_residual": 6.038418471637102e-22,
+  "min_valve_reaction": -7.875644580934704e-16,
+  "elapsed_s": 101.3165949879999
+}

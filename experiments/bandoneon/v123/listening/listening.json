@@ -1,0 +1,15 @@
+{
+  "order": [
+    "C_D2_only",
+    "C_base",
+    "B_parallel",
+    "C_valve"
+  ],
+  "common_linear_gain": 4.339165210723877,
+  "common_gain_db": 12.748125076293945,
+  "room": "synthetic shared stereo IR; nominal 1.2 s amplitude-decay RT60; not fitted",
+  "dry_clip_seconds": 12.65,
+  "room_clip_seconds": 14.099979166666667,
+  "gap_seconds": 0.65,
+  "peak_before_gain": 0.20741316676139832
+}

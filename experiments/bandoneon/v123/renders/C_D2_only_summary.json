@@ -1,0 +1,21 @@
+{
+  "case": "C_D2_only",
+  "fs": 96000,
+  "seconds": 12.649999999999999,
+  "notes": 13,
+  "events": 34,
+  "scored": 34,
+  "passed": 34,
+  "peak": 0.10459169156579808,
+  "rms_dbfs": -33.390858722724964,
+  "max_block_array_bytes": 73152000,
+  "estimated_monolithic_bytes": 3701491200,
+  "retained_diag_bytes": 35217600,
+  "raw_source_disk_bytes": 252595200,
+  "inlet_liters": 11.939129552551474,
+  "max_mass_residual": 1.2311534441662025e-12,
+  "max_bellows_energy_residual": 7.579222542306865e-15,
+  "max_valve_residual": 0.0,
+  "min_valve_reaction": 0.0,
+  "elapsed_s": 114.42047056699994
+}

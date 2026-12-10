@@ -1,0 +1,21 @@
+{
+  "case": "C_base",
+  "fs": 96000,
+  "seconds": 12.649999999999999,
+  "notes": 13,
+  "events": 34,
+  "scored": 34,
+  "passed": 34,
+  "peak": 0.14558860231996698,
+  "rms_dbfs": -32.485401882023794,
+  "max_block_array_bytes": 73152000,
+  "estimated_monolithic_bytes": 3701491200,
+  "retained_diag_bytes": 35217600,
+  "raw_source_disk_bytes": 252595200,
+  "inlet_liters": 12.545994416736786,
+  "max_mass_residual": 3.3669616573972494e-13,
+  "max_bellows_energy_residual": 2.191014195432068e-15,
+  "max_valve_residual": 0.0,
+  "min_valve_reaction": 0.0,
+  "elapsed_s": 104.29070284
+}
