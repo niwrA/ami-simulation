@@ -1,0 +1,36 @@
+name: v114 pressure memory research
+on:
+  push:
+    branches:
+      - research/v114-memory-stability
+    paths:
+      - 'experiments/bandoneon/v114/**'
+      - '.github/workflows/v114-memory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sustain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        rate: [96000, 192000, 384000]
+    env:
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+      NUMBA_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==1.26.4 scipy==1.13.1 pandas==2.2.3 numba==0.61.2
+      - run: python -m unittest discover -s experiments/bandoneon/v114 -p 'test_*.py'
+      - run: python experiments/bandoneon/v114/memory_trial.py --out "$RUNNER_TEMP/v114" --founders C --rates ${{matrix.rate}} --hold 10
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v114-C-${{matrix.rate}}
+          path: ${{runner.temp}}/v114/
