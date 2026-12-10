@@ -1,0 +1,9 @@
+test_closed (test_shared_bellows.SharedTests.test_closed) ... ok
+test_permutation (test_shared_bellows.SharedTests.test_permutation) ... ok
+test_single_equivalence_and_mass (test_shared_bellows.SharedTests.test_single_equivalence_and_mass) ... ok
+test_zero_compliance (test_shared_bellows.SharedTests.test_zero_compliance) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.089s
+
+OK
