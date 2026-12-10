@@ -1,0 +1,10 @@
+{
+  "fs": 96000,
+  "case": "C_valve",
+  "seconds": 1.65,
+  "reference_s": 8.765749396000047,
+  "optimized_s": 4.150251214000036,
+  "speedup": 2.1121009172723224,
+  "exact": true,
+  "returned_bytes": 225561600
+}
