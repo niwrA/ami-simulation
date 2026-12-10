@@ -1,0 +1,29 @@
+# v1.16: recording-driven evolutionary targets
+
+Continuation of v1.15. This is a reference-intake and comparison increment, not a new evolved physical model. The user supplied four video recordings and reported that a bandoneon player described real bandoneons as messy instruments with reeds not always fully working at the same time. User particularly notices bass roughness and wants two-handed Oblivion as a performance-level evolutionary target. These are qualitative observations, not measured reed activation or pressure data. Preserve them as research priorities.
+
+## Reference set
+See manifest.json for exact input filenames, SHA-256 hashes, audio properties, and private-reference status. All four MP4s decoded as 44.1 kHz stereo. Three close-up recordings and a fourth on-screen-labelled Oblivion performance. The source videos are not redistributed. The source chain, room response, dynamics processing, true pressures and instrument identity across sessions are not independently established. R03 is a D2 recording of the kind used in earlier calibration, so treat as development data; no claim that its hash matches an earlier file. Do not treat stereo channels or time windows as independent instrument holdouts.
+
+## Features and results
+analyse.py uses 250 ms Hann-windowed FFTs, padded to 65536 points, to extract 620 spectral rows (310 windows x two channels), 78 D2 rows and 42 existing B/C simulation rows. Dominant peaks and bands are descriptive, not isolated hand stems or score transcription. F0 is estimated from the even harmonic family in the 69-77 Hz region; this does not separately identify the mechanical frequencies of each reed. Harmonic peak-square share is not integrated acoustic energy or a psychoacoustic roughness metric. Off-grid energy uses a fixed +/-8 Hz or 0.4% frequency tolerance in the 45 Hz to 24*f0 band and is sensitive to drift, beating, window leakage and recording noise. High-harmonic percentages use the first 24 harmonic peaks only; uppermost frequencies around 1.8 kHz, not all treble frequencies. Comparison to dry simulations is preliminary, with no microphone/room fit. Selected earlier windows: 2.75, 3.0, 3.25 s; later: 7.5 through 9.5 s in 0.25 s increments. Groups are observation time, not measured pressure or labeled dynamic gestures.
+
+| Feature | Earlier median | Later median |
+|---|---:|---:|
+| F0/octave peak ratio dB | -2.68 | +0.95 |
+| Odd/even peak-square ratio dB | -10.38 | -5.61 |
+| H8-24 relative peak-square share % | 54.60 | 81.83 |
+| Off-grid energy % (defined above) | 0.41 | 0.48 |
+
+Late channel-specific medians: H8-24 share 78.96%, 86.84%; F0/octave +1.94, +0.77 dB; odd/even -5.29, -5.68 dB. Early to late median recorded level changes -9.32, -7.67 dB by channel. Digital RMS cannot establish actual pressure. C coupled at 4 s: F0/octave -50.68 dB, odd/even -50.14 dB, H8-24 share 2.03%. C low30 at 4 s: +2.31 dB, +3.92 dB, 3.89%. C low30 at 0.65 s: H8-24 share 28.54%. B shows similar discrepancies. These are not pressure-matched observations, nor evidence of which physical mechanism is responsible. Raw harmonic discrepancies motivate constrained recording-response-aware calibration.
+
+## Evolutionary design decisions
+1. Keep finite/numerical/geometry/energy gates, intended-note activation and pitch diagnostics. Do NOT impose universal equal reed activation, an unconditional min/max ratio, or permanent minimum fundamental amplitude. Distinguish authentic transient register imbalance from a prolonged wrong or missing intended note. Retain the v115 activation audit as a measurement; calibrate thresholds against recordings.
+2. Optimize dynamics-dependent spectral envelope, fundamental/octave and odd/even balance, variation through attacks and sustained windows, modulation and sidebands, and interharmonic energy separately. Do not maximize a generic roughness or high-frequency score. Include pitch stability and plausible physical limits. Evaluate multiple pressures, histories and notes; do not fit only D2.
+3. Use hierarchical latent variables: physical instrument family, individual reed/valve geometry, pneumatic impedance, shared bellows and chambers; gesture pressure and key travel; recording-specific gain, smooth spectral response and constrained reverberation. Keep room response outside the physical source model. Fit shared nuisance terms across notes; use matched recordings and independent sessions when available. Model variants should generalize across multiple references, not fit arbitrary spectral corrections for each note.
+4. Extend from a single octave-paired button to shared bellows across simultaneous left/right notes. Preserve continuity over note transitions; render both hands with a single pressure state. Add actual bass/treble balance and cross-note coupling to the fitness function. Test bass-only, melody-only and both-hand cases with identical geometry. Then compare a two-handed Oblivion passage to the supplied performance at a common score and aligned timing. Do not infer the score or individual hand stems from spectral bands alone. Fit room/recording effects separately and compare dry versions as well. Use independent listening feedback only once candidates are meaningfully improved.
+5. Keep B/C as founders and maintain a diversity of physically credible candidates instead of selecting the single smoothest sound. Multiobjective/Pareto evaluation is preferable to a single rigid weighted objective at this stage. No new optimization or acoustic renders performed in v1.16.
+
+## Reproduction
+python analyse.py --input /path/to/recordings --out /path/to/output --simulation /path/to/v115_research.zip
+Requires ffmpeg, Python NumPy and SciPy. The archive contains the extraction script, reference manifest and derived features. It does not contain original videos, performance audio or video frames. No GitHub writes made in this turn.

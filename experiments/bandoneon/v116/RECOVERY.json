@@ -1,0 +1,41 @@
+{
+  "archive": "v116_reference_research.zip",
+  "archive_sha256": "a907335836f0384d7de019f6ba0f24ea6948051625e19d2ec88fcf94553a2779",
+  "files": [
+    {
+      "path": "experiments/bandoneon/v116/README.md",
+      "sha256": "95f9f96e6f26d8f1bc2a53fd8f953408dd4e8c222c59355ceaa9af6e82af8579",
+      "git_blob": "169a88c2c3af8cc7e370766e65b27d99937ffa09",
+      "size": 5878
+    },
+    {
+      "path": "experiments/bandoneon/v116/analyse.py",
+      "sha256": "de73ee40c3bd2896ac6c5f8c7e7295b20779341ff3286b85e2b955940c99740b",
+      "git_blob": "0b3709713ac41344fac1eca58ad265e8f5675dac",
+      "size": 6206
+    },
+    {
+      "path": "experiments/bandoneon/v116/simulation_d2_features.csv",
+      "sha256": "3699abc09b99cf3c67f63146111c33d20d6e08e79a3db2dfa220f7b6b2d0d7d1",
+      "git_blob": "6fa52dc59ac8b98961cd751361290fc7714f9660",
+      "size": 24497
+    }
+  ],
+  "excluded": [
+    {
+      "path": "manifest.json",
+      "sha256": "b8ebc56c6f3e039826490255e7872fd09aaa27b1e20562f98694d906840444c1",
+      "size": 3131
+    },
+    {
+      "path": "reference_d2_features.csv",
+      "sha256": "fdbb1f87da657d5a59bba9c61e263d4bf44df02bb621c59a9a072331ac6bbf86",
+      "size": 44669
+    },
+    {
+      "path": "reference_spectral_windows.csv",
+      "sha256": "701a738be9503ce4b6e37bc55b354caa9aa0aed1d6f9a1daeed047fb72b29486",
+      "size": 146829
+    }
+  ]
+}

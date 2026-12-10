@@ -1,0 +1,194 @@
+{
+  "archive": "v117_research.zip",
+  "archive_sha256": "50740792dfea76ccf3f7787e82931f93e3de09af9fd7bfb8cb1f92143844c0b7",
+  "files": [
+    {
+      "path": "experiments/bandoneon/v117/README.md",
+      "sha256": "8b561b055dec70797f0c87df7515d75e26a83576f218c9f96c64e41d5d6ff5a9",
+      "git_blob": "3bebe83c0714f17b0a469e8ed728fd0e76bb4033",
+      "size": 4575
+    },
+    {
+      "path": "experiments/bandoneon/v117/V116_README.md",
+      "sha256": "95f9f96e6f26d8f1bc2a53fd8f953408dd4e8c222c59355ceaa9af6e82af8579",
+      "git_blob": "169a88c2c3af8cc7e370766e65b27d99937ffa09",
+      "size": 5878
+    },
+    {
+      "path": "experiments/bandoneon/v117/reference_features.py",
+      "sha256": "de73ee40c3bd2896ac6c5f8c7e7295b20779341ff3286b85e2b955940c99740b",
+      "git_blob": "0b3709713ac41344fac1eca58ad265e8f5675dac",
+      "size": 6206
+    },
+    {
+      "path": "experiments/bandoneon/v117/d2_parameters.json",
+      "sha256": "e9be78288d797999ba9f3111373b48819b4960c782e41e3307c301091e089f27",
+      "git_blob": "fba3040b189cecf583bc8654361a4bbc56b494fb",
+      "size": 5424
+    },
+    {
+      "path": "experiments/bandoneon/v117/geometry_kernel.py",
+      "sha256": "0bc29755319ce0c2aa19c84230749b9437d501e9652d6d31ed3a9ae5f8aa6818",
+      "git_blob": "922ff45b5578898f045e91670b080169792e9eb7",
+      "size": 4595
+    },
+    {
+      "path": "experiments/bandoneon/v117/trial.py",
+      "sha256": "066e833b35b7bed18556b47d6a123ce3446c0786b5b6ae52d75ef2dd2858f58a",
+      "git_blob": "bc89d40dc985c2aa9e9803f72ab0e7cb97f3862b",
+      "size": 5109
+    },
+    {
+      "path": "experiments/bandoneon/v117/evolve.py",
+      "sha256": "f449b2bb448acea5fabab592f98db9f02346ff9535c46c9f0d0ecd550d4920fb",
+      "git_blob": "189146fe7cceed990a3ba77ffc21f58e9bb5314a",
+      "size": 6881
+    },
+    {
+      "path": "experiments/bandoneon/v117/radiation_render.py",
+      "sha256": "2968e3033746cf3f6dc62f2178aed40f35818a1acccb9838cca18b873bb8ee86",
+      "git_blob": "c5bd82db448d627be3cde0c8ecd72115ffbeac94",
+      "size": 6985
+    },
+    {
+      "path": "experiments/bandoneon/v117/radiation.py",
+      "sha256": "0957bbdde002b22cc263ee99cbfca35b47c3c6aa5e52c7ec84ff4487688ddfbb",
+      "git_blob": "a3dd644c2d0ba1f56928dfe64b638579db06c3b7",
+      "size": 1584
+    },
+    {
+      "path": "experiments/bandoneon/v117/individual_kernel.py",
+      "sha256": "c747d01257739a2e9b7a95e2971e68822836ebfc505c0814da4b2c4a59746060",
+      "git_blob": "4532c933a2508b90157068084e88b0dd9d18bcb3",
+      "size": 4613
+    },
+    {
+      "path": "experiments/bandoneon/v117/individual_render.py",
+      "sha256": "a51dd4eedc181de7330a34c088044f2555bad76cef58324f7ae6ee493cf75451",
+      "git_blob": "a5d632d1d8c563a21bf733decd6f8f7c64b3f8de",
+      "size": 7133
+    },
+    {
+      "path": "experiments/bandoneon/v117/individual.py",
+      "sha256": "19e1f878b41015506f58e8f51950c1e870d7d13d77ce07d542d6759f8a099d26",
+      "git_blob": "957fdd10225c076ec30dd45e06425a1d3a25f61f",
+      "size": 2137
+    },
+    {
+      "path": "experiments/bandoneon/v117/screen/population.json",
+      "sha256": "c55c6364b5e12a0929347222375c2825a809fb8537b0eb4ca980a0836c042fe1",
+      "git_blob": "806a06de34df68f275aa525061356dd28b777598",
+      "size": 143782
+    },
+    {
+      "path": "experiments/bandoneon/v117/screen/summary.csv",
+      "sha256": "207658bfd9b6056d824c1894d804c9946d1c4329b742bce8bce59aca033b32c9",
+      "git_blob": "1955c1af9e2ced09a559419aad3f7fe8b51b3b64",
+      "size": 16348
+    },
+    {
+      "path": "experiments/bandoneon/v117/confirm/population.json",
+      "sha256": "5bc21c17cc68cb67430672c28741086917fe6ea116f3ab4b3aa1ef5e3999c548",
+      "git_blob": "2c4a0611fe00ba28e164cdada911168032693a8a",
+      "size": 51345
+    },
+    {
+      "path": "experiments/bandoneon/v117/confirm/summary.csv",
+      "sha256": "6f3f5bea384120ce95840824dca898ab0aca2d9909b84a404152cde3ae17cc23",
+      "git_blob": "995a0c62e168759ef25e717045b444b894fbac64",
+      "size": 6125
+    },
+    {
+      "path": "experiments/bandoneon/v117/individual/screen.csv",
+      "sha256": "76ea5f8d8654fe6d1e8575d1d7c9e4ceba6ec36aa74684113b464fdb125bbdab",
+      "git_blob": "1876a3d06a6c7f594176b0f6e7b92d901639a528",
+      "size": 11889
+    },
+    {
+      "path": "experiments/bandoneon/v117/individual/population.json",
+      "sha256": "76fe2472ad37e9d685726db7c44a34062c6e146277b7543a9adcb11584c0aaa7",
+      "git_blob": "ab5746b1daae90f7355ca70d82255448b2bab362",
+      "size": 107047
+    },
+    {
+      "path": "experiments/bandoneon/v117/individual/confirm.csv",
+      "sha256": "a2f632373c06dac33f5098b0d4f6aa2e35a64cb73dd0e984dfad5ce9cffe8f8c",
+      "git_blob": "f9c3a9dec98b3065fed85ad43054c60b0807772b",
+      "size": 2738
+    },
+    {
+      "path": "experiments/bandoneon/v117/individual/confirm.json",
+      "sha256": "75d9b0c6116062a1f34610aa41b677345dec287cbce14722dfc1e34dfe6b4d68",
+      "git_blob": "6c0d6a275b43470b1b03b118f5f453dd6865a1f0",
+      "size": 21425
+    },
+    {
+      "path": "experiments/bandoneon/v117/radiation/metrics.csv",
+      "sha256": "a3ed7bf1f1abef1f159dc92e1f63306f0b7a4cd411b1b6d987ad8bb645e7c455",
+      "git_blob": "98385b289ea53d5e1f28b1f468125272e9c639d9",
+      "size": 20735
+    }
+  ],
+  "excluded": [
+    {
+      "path": "reference_manifest.json",
+      "sha256": "b8ebc56c6f3e039826490255e7872fd09aaa27b1e20562f98694d906840444c1",
+      "size": 3131
+    },
+    {
+      "path": "reference.csv",
+      "sha256": "fdbb1f87da657d5a59bba9c61e263d4bf44df02bb621c59a9a072331ac6bbf86",
+      "size": 44669
+    },
+    {
+      "path": "confirm/C09.wav",
+      "sha256": "e60e01d201089280bf866f3d3abf21db354bfaade7f4b2f8764427e6d39bea75",
+      "size": 393658
+    },
+    {
+      "path": "confirm/B04.wav",
+      "sha256": "d5ead35e5d0700d0d562382bb1bb1b8bd4c0afebf6a82b02e47c83a03bcea04a",
+      "size": 393658
+    },
+    {
+      "path": "confirm/B08.wav",
+      "sha256": "45f12ea7bccb9e86fafde3e4e772aa4bac930c5767672ca0db681351d0df1510",
+      "size": 393658
+    },
+    {
+      "path": "confirm/C.wav",
+      "sha256": "733f51de080ab13797f5e0b068d43fb6c0dd64cb4fa9f2e49d63a8e4ce22e617",
+      "size": 393658
+    },
+    {
+      "path": "confirm/B.wav",
+      "sha256": "1112cb6eb699a40b9412985fca5bdf982d86f5d5fe69ebafb6e74112404b8c69",
+      "size": 393658
+    },
+    {
+      "path": "individual/Ci07.wav",
+      "sha256": "044f47412989506f3ef63956f46522253f2d64c666735f6b00a69f6ebe26745d",
+      "size": 393658
+    },
+    {
+      "path": "radiation/B_650_350_stems.npz",
+      "sha256": "f9dbd9459d007a9587f0388b3a7b740030d07a16c021cb354e0546dc2731ac75",
+      "size": 1450236
+    },
+    {
+      "path": "radiation/C_800_200_stems.npz",
+      "sha256": "179e4f30e9b29500da5f9e0adb4760409bcc01a67c71e8607f0243ad4ef85e76",
+      "size": 1451147
+    },
+    {
+      "path": "radiation/B_800_200_stems.npz",
+      "sha256": "b3632463797b778c34c956bd064f08c3669a618add412e2075d65bc97478305c",
+      "size": 1449760
+    },
+    {
+      "path": "radiation/C_650_350_stems.npz",
+      "sha256": "08463f337fc861c758f4bb7e6706d4ad334467903d977212144784b820c6675a",
+      "size": 1450470
+    }
+  ]
+}
