@@ -1,0 +1,9 @@
+# Bandoneon Research listening lab
+
+A static, dependency-free GitHub Pages site. Enable Pages in repository Settings > Pages, choose Deploy from a branch, main, /docs. The URL is https://niwra.github.io/ami-simulation/listening/ once published. No build step, no external scripts, tracking, cookies or server-side feedback storage.
+
+The initial benchmark is v1.31 (commit 9fe73f5e65afa6172f3afb30ef42d3d2e445afac): B (preferred diagnostic EQ), E (original bass plus directional treble), F (moderate bass contraction plus recalibration and directional treble). Source is the locally archived v131 room_comparison.wav and dry_comparison.wav, split using listening.json (8.8190625 s dry, 10.2690417 s room, 0.65 s gap). Common PCM gain is preserved. MP3 listening copies: 48 kHz mono dry at 96 kb/s; 48 kHz stereo room at 128 kb/s. This is lossy encoding; use archived WAVs for quantitative research or especially subtle listening judgments. All plotted metrics come from original uncompressed v1.31 results, not MP3. Original recordings, raw score data, and full simulation archives are not published.
+
+The page switches at the same elapsed position using HTMLMediaElement, with playback resumption after loading; buffering can cause an audible gap. It is not a sample-accurate ABX test. Feedback is optional and stored only in browser localStorage. The direct audio URLs remain available from the GitHub repository regardless of Pages deployment.
+
+For future increments: preserve previous versioned audio paths, add a new benchmark selector/data entry, reuse the exact same excerpt/gestures and common gain for within-benchmark comparisons, and record physical settings, render sample rate, provenance and any lossy encoding. Publish only appropriate synthesized listening excerpts, never private references.
