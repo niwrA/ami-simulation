@@ -1,0 +1,12 @@
+{
+  "gain": 7.630009968498505,
+  "cases": [
+    "A_original",
+    "B_moderate",
+    "C_stronger"
+  ],
+  "dry_seconds": 8.8190625,
+  "room_seconds": 10.269041666666666,
+  "gap_seconds": 0.65,
+  "filters": "two high shelves at 1400/3500 Hz; each +6 dB for B, +9 dB for C; no physical state changes or pitch processing"
+}

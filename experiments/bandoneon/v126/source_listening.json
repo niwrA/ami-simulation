@@ -1,0 +1,15 @@
+{
+  "order": [
+    "baseline",
+    "jet+0.1*flow",
+    "jet only"
+  ],
+  "dry_rms_match_gains": [
+    1.0,
+    4.065215071691342,
+    5.9685180381681
+  ],
+  "common_gain": 6.385004627870907,
+  "room": "same synthetic IR",
+  "warning": "RMS matching is not perceived loudness matching or a physical radiation calibration"
+}
