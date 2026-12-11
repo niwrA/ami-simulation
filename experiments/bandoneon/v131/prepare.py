@@ -1,0 +1,16 @@
+from pathlib import Path
+p=Path(__file__).parent
+s=(p.parent/'v129full/direction_stateful.py').read_text()
+s=s.replace('gpowers):','gpowers,cd_closed,cd_open,cd_scale,direction_scale):',1)
+s=s.replace('A=width*.5*g;cd=.75','A=width*.5*g;cd=cd_closed+(cd_open-cd_closed)*sep/(cd_scale*(gbase+overlap)+sep)',1)
+s=s.replace('ratio=sep/(.5*(gbase+overlap)); momentum+=rho*q[r,j,side]*abs(jet)/np.sqrt(1+ratio*ratio);fr+=q[r,j,side]','ratio=sep/(direction_scale*(gbase+overlap)) if direction_scale>0 else 0.; momentum+=rho*q[r,j,side]*abs(jet)/np.sqrt(1+ratio*ratio);fr+=q[r,j,side]',1)
+s=s.replace('ae=w*.5*gg;ie=', 'ae=w*.5*gg;cd=cd_closed+(cd_open-cd_closed)*se/(cd_scale*(ge+ov)+se);ie=',1)
+s=s.replace('ratio=se/(.5*(ge+ov));','ratio=se/(direction_scale*(ge+ov)) if direction_scale>0 else 0.;',1)
+s=s.replace('perimeter_factor,state=None):','perimeter_factor,cd_closed,cd_open,cd_scale,direction_scale,state=None):')
+s=s.replace('widths[j],gpowers[j])','widths[j],gpowers[j],cd_closed[j],cd_open[j],cd_scale[j],direction_scale[j])',1)
+(p/'register_kernel.py').write_text(s)
+s=(p.parent/'v129full/musical_direction.py').read_text().replace('from direction_stateful import run_block','from register_kernel import run_block').replace("CASES=['C_base','C_tuned']","CASES=['C_tuned','C_mild','C_mild_tuned']")
+s=s.replace("if case=='C_tuned':","if case in CASES:")
+s=s.replace('  geoms.append(geom)',"  if case=='C_mild_tuned' and h=='left':\n   correction=json.loads((Path(__file__).parent/'bass_calibration.json').read_text())[f'{h}_{n}'];geom[5][:,0]*=np.array(correction['scale'])\n  geoms.append(geom)")
+s=s.replace(' return geoms,(*args(geoms),.02,.005,1.,.04,*o)'," bass=np.array([h=='left' for h,n in NOTES]); change=bass & (case!='C_tuned')\n return geoms,(*args(geoms),.02,.005,1.,.04,*o,np.where(change,.65,.75),np.where(change,.85,.75),np.ones(nn),np.where(bass,0.,.5))")
+(p/'render.py').write_text(s)
