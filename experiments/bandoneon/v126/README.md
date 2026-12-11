@@ -4,7 +4,7 @@ User found v1.25 musically better but missing higher frequencies. Keep its indep
 
 ## Controlled listening
 
-A = v125 unchanged; B = two smooth high shelves of +6 dB each at 1400 and 3500 Hz; C = +9 dB each. Filters use unity DC gain, causal stable second-order sections, not pitch correction. Common linear playback gain 7.63001 across dry and synthetic-room versions; original relative level differences retained. B median 2–4/4–8 kHz shares 2.7640/0.15008%, C 5.2519/0.46739%. These are deliberately external response sensitivity controls, not proposed physical reed or radiation closures. No selection pending listening.
+A = v125 unchanged; B = two smooth high shelves of +6 dB each at 1400 and 3500 Hz; C = +9 dB each. Filters use unity DC gain, causal stable second-order sections, not pitch correction. Common linear playback gain 7.63001 across dry and synthetic-room versions; original relative level differences retained. B median 2–4/4–8 kHz shares 2.7640/0.15008%, C 5.2519/0.46739%. These are deliberately external response sensitivity controls, not proposed physical reed or radiation closures. Listening feedback: user prefers B and reports that C begins to sound artificial in the bass. Retain A as the unmodified physical baseline, B as the preferred brightness target, and C as an excessive-brightness perceptual control. This is a subjective result for the supplied musical comparison, not a measured physical transfer function. Do not select candidates solely by maximum upper-band energy.
 
 ## Source separation
 
