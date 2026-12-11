@@ -1,0 +1,20 @@
+{
+  "order": [
+    [
+      "A",
+      "baseline",
+      "C_base"
+    ],
+    [
+      "B",
+      "tuned",
+      "C_tuned"
+    ]
+  ],
+  "gain": 5.6397294998168945,
+  "peak": 0.15958212316036224,
+  "dry_clip_s": 6.306520833333333,
+  "room_clip_s": 7.7565,
+  "gap_s": 0.65,
+  "room": "same synthetic stereo IR as v123, not fitted"
+}

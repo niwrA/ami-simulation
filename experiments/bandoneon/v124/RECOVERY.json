@@ -1,0 +1,275 @@
+{
+  "files": [
+    {
+      "path": "experiments/bandoneon/v124/README.md",
+      "sha256": "459ca24c4045229aee6be0c36e457e5725918eb8f0dbdd21099f1c68bfa09ef8",
+      "git_blob": "6fb33a4b19991a039a588c9925986e0be9358167",
+      "bytes": 5251
+    },
+    {
+      "path": "experiments/bandoneon/v124/baseline/C_base_notes.csv",
+      "sha256": "d4c96e9176fe37c736b9ac516decdd23d6872e008673bc1df24f01ab00a8e7b0",
+      "git_blob": "5835d94f94509ac793b8b2bc952e4d314a7680dc",
+      "bytes": 13392
+    },
+    {
+      "path": "experiments/bandoneon/v124/baseline/C_base_summary.json",
+      "sha256": "4a56f3a456ee8eda5b53eeb7e2f1e0fc52d15e7719e62b57c4e2d8d839d1d7e1",
+      "git_blob": "84264864861cafe7c9661371a9a96c73c1068693",
+      "bytes": 581
+    },
+    {
+      "path": "experiments/bandoneon/v124/calibration_v123.csv",
+      "sha256": "2e7c2041dcca2c801e8d099dc7ac5be51a407f4114931230efe40dda6c883f27",
+      "git_blob": "56bf260da78636c4e688ab7afa68729ce1ea2932",
+      "bytes": 7840
+    },
+    {
+      "path": "experiments/bandoneon/v124/d2_parameters.json",
+      "sha256": "e9be78288d797999ba9f3111373b48819b4960c782e41e3307c301091e089f27",
+      "git_blob": "fba3040b189cecf583bc8654361a4bbc56b494fb",
+      "bytes": 5424
+    },
+    {
+      "path": "experiments/bandoneon/v124/g4_parameters.json",
+      "sha256": "27eb34f3b83225593162c4373d9db845bb5d590ecc3e6ccba7009475699ad02b",
+      "git_blob": "4dcb268e78f997fd849177a29582007cf35e17c8",
+      "bytes": 4372
+    },
+    {
+      "path": "experiments/bandoneon/v124/geometry_kernel.py",
+      "sha256": "0bc29755319ce0c2aa19c84230749b9437d501e9652d6d31ed3a9ae5f8aa6818",
+      "git_blob": "922ff45b5578898f045e91670b080169792e9eb7",
+      "bytes": 4595
+    },
+    {
+      "path": "experiments/bandoneon/v124/impedance_trial.py",
+      "sha256": "bc9c48e555e48f8e5da10c44643e6be6e748c3328fc3110c8a61abdd6247e06c",
+      "git_blob": "c78aaba4ee97ee37f87f6842c683effa5b91342c",
+      "bytes": 3924
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/left_38.json",
+      "sha256": "ef4ccd90e469116b09147b23233b25d090041105bb5b4a20eac9b131e64ec63f",
+      "git_blob": "a13baf23888e9a2179bf14b65fa4d59e56900102",
+      "bytes": 4819
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/left_41.json",
+      "sha256": "8c2ee29a7b4653886da1c7f145fde7ca9d03496efab97b971d22f0e27b170ae6",
+      "git_blob": "127071b1eb91f5e3b0ff1640c3645d7c9128756b",
+      "bytes": 4827
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/left_43.json",
+      "sha256": "cdefbca45e4526bbe0819645ae11ca669191937593bb2ff85becaa6b1abd53a4",
+      "git_blob": "b4e7194c29cf09f95fac6d0f28ae52fe0b190d91",
+      "bytes": 4819
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/left_45.json",
+      "sha256": "f43049e04f5141dba9ffc1cb8b8c7558d1ad8ee448fc4067213fb9a3515cbf5a",
+      "git_blob": "74ac761e9dc448875970e61728290e76be4e238b",
+      "bytes": 4825
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/left_46.json",
+      "sha256": "386e7abaca761412a43f0bf8d25dc6a49cb776666413898a0f16db12ef99d222",
+      "git_blob": "19e2bfa16b763ce5a569f39a42455fe14c1fd908",
+      "bytes": 4827
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/left_49.json",
+      "sha256": "cedb2878208dedbca334c7021799e4bed50038f255aa41208e4a3832793d1b22",
+      "git_blob": "fe23851b644558c190ddbf0a212b1c1e1096762e",
+      "bytes": 4866
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/right_57.json",
+      "sha256": "de00b034e36e0856c06952ad2d70673d22362bd4a277428d0a322e492fa89e88",
+      "git_blob": "442b38e7387b84a739565353d67dc200419d33da",
+      "bytes": 4346
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/right_58.json",
+      "sha256": "e82745b8321f9ad596d8140376a5b80c12ca91cff92de2af40baa6b1a6a4883d",
+      "git_blob": "0cd9ec8fc88fa372c1c910ea981bf88e9050bf48",
+      "bytes": 4359
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/right_62.json",
+      "sha256": "24bcd57e54673e41c29ecf0608c77554ccfe698591f1ce6f4864dcdae3673dac",
+      "git_blob": "6a7b286520f53f1ae1ffc7964654c286e73d5d3d",
+      "bytes": 4368
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/right_64.json",
+      "sha256": "712991acf128958fad014c486242163e718fceeed70cfb4d8ceaff5bc02584f2",
+      "git_blob": "7e4eae50f9f567014f377c423bbea83a60939559",
+      "bytes": 4368
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/right_65.json",
+      "sha256": "e43293c4648d96aaa84f452a69943f630c37134d2d431bb66e8a8ca474a68933",
+      "git_blob": "4ea76d0e632fe5d0ba7c9a746e42844ee571e986",
+      "bytes": 4369
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/right_67.json",
+      "sha256": "27eb34f3b83225593162c4373d9db845bb5d590ecc3e6ccba7009475699ad02b",
+      "git_blob": "4dcb268e78f997fd849177a29582007cf35e17c8",
+      "bytes": 4372
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/right_69.json",
+      "sha256": "1e47167383c202a7bf4f23192e9b39a109ec2e8b91dad1cb31eaa94a302ea7d2",
+      "git_blob": "cf868bbefb4131bd0e094201b57ea9c55debebee",
+      "bytes": 4365
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/right_70.json",
+      "sha256": "96442770f5371b04ff677c7fc56a3b1c64c5c8af99ee31ba7d9846c748f04529",
+      "git_blob": "234fe05b9791216b31dbbb882215dc5127ec23aa",
+      "bytes": 4363
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/right_73.json",
+      "sha256": "44a900d02d68abe0647c3009d6b68f85a0f127b8cd621d0e077e48c233ac6664",
+      "git_blob": "50ecd77d457622dd6034a6cada1eec62f68a8552",
+      "bytes": 4363
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory/right_74.json",
+      "sha256": "80b30a1605841f2dc52dbecc0578dd359ce6617b76bbb7a142b022b78df42351",
+      "git_blob": "e2f7c5f79dd9e6d06701768e6addd19bf2a6edb5",
+      "bytes": 4372
+    },
+    {
+      "path": "experiments/bandoneon/v124/inventory_generate.py",
+      "sha256": "765165f17b580f4e2f12b18c50a9a4678a9958afa059b0940a6e0e39ab07af5b",
+      "git_blob": "587c30e6fd56c0ef93b259ddcdf5b0b3e535519f",
+      "bytes": 1247
+    },
+    {
+      "path": "experiments/bandoneon/v124/legacy_poly_kernel.py",
+      "sha256": "834aa275fb4811513ef694f930c62bc55ffaf96c9234f40d264d6d9d95e69b4a",
+      "git_blob": "6b39ed9e5f6ebab808f062691669bc9744f6eac9",
+      "bytes": 5932
+    },
+    {
+      "path": "experiments/bandoneon/v124/legacy_valve_kernel.py",
+      "sha256": "ca2fbd34525b5d5b0c470f669d86b347fc48f9a865a3c2faffb3323eceac53e9",
+      "git_blob": "67fa6ab9f0fabad508f98070e030d5131aec5f93",
+      "bytes": 7775
+    },
+    {
+      "path": "experiments/bandoneon/v124/listening/listening.json",
+      "sha256": "31b681a8c5c11206fdd1b8d27b83487d9561686ef1997680bf601d2902d46f8d",
+      "git_blob": "0561444f8b55af55dc181ed9cfcb6fe455ce48cf",
+      "bytes": 327
+    },
+    {
+      "path": "experiments/bandoneon/v124/listening.py",
+      "sha256": "af7a5b7997f8c795c28e26727b215c298b78532d864fa01668372638b3c2d823",
+      "git_blob": "904f2c305fe8203dc939ad1c9ad6ecd2fa57fa12",
+      "bytes": 2312
+    },
+    {
+      "path": "experiments/bandoneon/v124/long_render.py",
+      "sha256": "1076a9cce1dbe13bea930ed80bcad13a3bf909d83df49de660045d453c570aad",
+      "git_blob": "bb7cd4e9305c2221651be02b15dbe8b147eb9527",
+      "bytes": 6768
+    },
+    {
+      "path": "experiments/bandoneon/v124/make_listening.py",
+      "sha256": "ea1e3c15be87d577c062e8b1c18155c11a5daf44980c26c68f6721a4d733b62a",
+      "git_blob": "bc7e8c79ba83654dc627f1cbffc0a511365a2203",
+      "bytes": 1388
+    },
+    {
+      "path": "experiments/bandoneon/v124/musical_score.py",
+      "sha256": "569639839060b1ab438d306b2753c7ef6689e7b2b509f23f7a261d322dbf859d",
+      "git_blob": "7816847f9d07daec90e4b6b862119b79460c507c",
+      "bytes": 2829
+    },
+    {
+      "path": "experiments/bandoneon/v124/poly_kernel.py",
+      "sha256": "ec982cc00c5ca83f1c3c55c3f4775c24cdc78e0cfe04cebccff318c1c7e43c84",
+      "git_blob": "16035c0364894c50f2046076296aab8341a3a195",
+      "bytes": 13449
+    },
+    {
+      "path": "experiments/bandoneon/v124/poly_trial.py",
+      "sha256": "f61e650d70efbfa67e49d3343baf389f61180e2db328d380f2c63465b79f3274",
+      "git_blob": "56d6a604bc8096ef3550cf3cdf81df7caac3bb88",
+      "bytes": 3948
+    },
+    {
+      "path": "experiments/bandoneon/v124/reference_kernel.py",
+      "sha256": "9fe10b14971da5286474c1eaf590d0e3d79afa2a4f2ce67f472f0ca635096498",
+      "git_blob": "f6d21397a304f7361ec47ca65782ea92fde0e942",
+      "bytes": 12635
+    },
+    {
+      "path": "experiments/bandoneon/v124/score.csv",
+      "sha256": "e3b7a8e4ec99e69e381034074517be5e7eabb4d2faa1bd179627b70c7950a0b4",
+      "git_blob": "4faa53efbfd0e458d1a0910a70062e1e99348915",
+      "bytes": 2162
+    },
+    {
+      "path": "experiments/bandoneon/v124/shared_bellows.py",
+      "sha256": "18539bd6ea681c87bd2f3a28b662e6f9e7b31ed36bf0a60b79b7b10a5c16c87e",
+      "git_blob": "6b4389626aff9cb9c56a3570bd11ab9401fa473b",
+      "bytes": 1312
+    },
+    {
+      "path": "experiments/bandoneon/v124/stateful_kernel.py",
+      "sha256": "c79139200fe54c3e22e2fed3808f8ca414804ce2ab91244892d4128a35a2c048",
+      "git_blob": "cff7d88542dd67535cc605519b88afc044accc37",
+      "bytes": 13611
+    },
+    {
+      "path": "experiments/bandoneon/v124/summarize.py",
+      "sha256": "b3af80b984e3673a376882ee3ffc2275e56bd2099a21c10a48eee6c0152cc2b2",
+      "git_blob": "e8a6015a9e8c1a071b8a6bd82879ad3b48e201eb",
+      "bytes": 1437
+    },
+    {
+      "path": "experiments/bandoneon/v124/summary.csv",
+      "sha256": "99208f6cb41f928f1ffbaea01eaf90abb11fca6031a412dc020a62f9cac217a1",
+      "git_blob": "f6cd8cd405c31517a925abbca0ed26941090fe8f",
+      "bytes": 2292
+    },
+    {
+      "path": "experiments/bandoneon/v124/trial.py",
+      "sha256": "066e833b35b7bed18556b47d6a123ce3446c0786b5b6ae52d75ef2dd2858f58a",
+      "git_blob": "bc89d40dc985c2aa9e9803f72ab0e7cb97f3862b",
+      "bytes": 5109
+    },
+    {
+      "path": "experiments/bandoneon/v124/tune.py",
+      "sha256": "634bc6a5aee3148f200b1403e7dca6a51795a544804ff9c32884a465db7462b3",
+      "git_blob": "62f669ce1c28135df61668cf62fd0b5287e24e69",
+      "bytes": 1847
+    },
+    {
+      "path": "experiments/bandoneon/v124/tuned/C_tuned_notes.csv",
+      "sha256": "64afa69bbf3334ac521eaf019565487e5b1aaee600ae2e4f54986cb7db32ef35",
+      "git_blob": "b99eceada2dfec2429e33c741eebf80a4ec5e665",
+      "bytes": 13471
+    },
+    {
+      "path": "experiments/bandoneon/v124/tuned/C_tuned_summary.json",
+      "sha256": "0bbc9b7131508ba0324fe0bfac8e490abb0169cab779fb8484c740a334658b1d",
+      "git_blob": "c8d2e6fd71eb735419f3c67ebf41a62b61c46300",
+      "bytes": 584
+    },
+    {
+      "path": "experiments/bandoneon/v124/tuning.json",
+      "sha256": "31063c8d48b16950367a9bbcef73fdebc9ffec7a190b9eb856ff03002159a5ad",
+      "git_blob": "8256d168ef6daea17afb90c85f4d025255d76374",
+      "bytes": 4476
+    }
+  ],
+  "excluded": "raw WAV/NPZ, logs, caches"
+}
