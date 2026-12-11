@@ -1,0 +1,24 @@
+# v1.28 — Variable-inertance moving-boundary sensitivity
+
+Preserve v125 preferred C-based tuned musical instrument and v126 B brightness target. This isolated D2 study uses the older frozen B/C natural-frequency parameters, merged tip, prescribed reservoir pressure and original acoustic gain; not the independently tuned v125 instrument or full polyphony. No EQ, digital pitch correction or new listening candidate.
+
+## Model
+For idealized generalized volume displacement with velocity q, kinetic energy T=I(x)q^2/2 and I=rho*path/A, the lumped Lagrangian equation is d(Iq)/dt=dp-Rq-Kq|q|. Its reciprocal mechanical force is +q^2/2*dI/dx. At each frozen geometry step, transfer generalized momentum via q*=Iold/Inew*qold, then solve the signed dissipative backward Euler step. Use current geometric derivative and new q for staggered reciprocal force. The new force is added to the legacy empirical jet loading; these may partly double-count real aerodynamic stresses. Open control volumes also need advective momentum flux and appropriate boundary conditions, which this model does not resolve. This is a candidate lumped closure, not a proof of energy-conserving fluid-structure coupling or a measured force law. The local gradient is computed from the existing combined gap law; no change to rest geometry, damping or chamber solver. Split tips are explicitly rejected.
+
+Cases: base (0,0), momentum_only (1,0) intentionally nonreciprocal diagnostic, half (.5,.5) heuristic interpolation, reciprocal (1,1). Two unittest cases pass, 1000 randomized gradient checks and 1000 frozen-geometry momentum/energy identities. These are local equations, not a complete moving-boundary energy audit. Short 250 ms controls match all six original arrays bitwise at both rates for each founder and pressure history tested. No correction promoted.
+
+## Results
+16 unique screening runs at 96 kHz (B/C, 650->350 and 800->200 Pa, four closures); 8 unique confirmation runs at 192 kHz (650->350). Each 2.2 s, 2 windows (0.50–0.75 s and 1.65–1.90 s). Base and momentum-only pass 12/12 windows each across both rates; half and reciprocal each pass 0/12. Reciprocal fundamental pitch error +43.16 to +136.81 cents at 96 kHz, +47.54 to +98.32 at 192 kHz. At 192 kHz B late momentum-only raises H8–24 peak-square share 1.7993%->3.8467% but reduces absolute jet 4–8 kHz band energy by 17.43 dB, and total relative 4–8 kHz share .011116%->.000037%. C late H8–24 decreases 5.9020%->4.0802%, jet 4–8 kHz drops 15.39 dB. More lower-order harmonic richness does not imply more audible high-frequency brightness. Band energies are same-window fixed-gain FFT comparisons, not calibrated dB SPL. H8–24 is squared harmonic peak share, not integrated power. Gate: abs fundamental error <=35 cents, octave mismatch <=3 Hz, RMS>-65 dBFS, peak modal displacement/length <.2, no clipping. Pitch diagnostics use expected frequency neighborhood and do not prove both reeds are active; no strict v125 musical gate. All arrays finite. No claims of independent validation against recorded D2.
+
+## Partitioned inertance
+Replace I by f*rho*path/A+(1-f)*rho*path/Aref with Aref=width*.5*0.5 mm. This partitions the original nominal path length into moving-gap and stationary-passage components. Only the moving component enters dI/dx. Fixed reference gap is hypothetical, not measured; same resistance and pressure losses as before. Full momentum and reciprocal force, f=.25/.5/.75. Six 96 kHz runs, 12 windows, only B f=.25 late passes gate, all others fail. None improves 4–8 kHz radiation relative to matching control. No high-rate confirmation of partition cases. The negative result does not rule out more realistic inertia/convective transport, and the arbitrary reference gap is not an optimized geometry.
+
+## Reproduction
+From this directory, NumPy/SciPy/Numba; set OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMBA_NUM_THREADS=1. The source snapshots are frozen; no private reference data needed.
+```
+python -m unittest -v test_moving
+python experiment.py --out screen
+python experiment.py --fs 192000 --histories 650:350 --out confirm
+python partition_trial.py --histories 650:350 --cases local25 local50 local75 --out partition96
+```
+32+16+12 = 60 unique measurement windows across 30 unique configurations, not including regression checks. Five configurations were rerun to recover incomplete CSV snapshots; screen_complete.csv and confirm_complete.csv consolidate unique rows. Audio and logs are local archive only. No new musical render: none of the reciprocal closures passes both windows in either pressure history. Retain v125/v126 B listening reference. Next distinguish physical convective momentum transport and actual short throat/edge geometry from the empirical jet force; compare separate local pressure and work terms before fitting geometry to sound. Do not equate this local inertance experiment with a globally conservative CFD solution.
