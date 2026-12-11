@@ -1,0 +1,8 @@
+test_dc_and_stability (test_network.NetworkTests.test_dc_and_stability) ... ok
+test_nodal_solution_and_power (test_network.NetworkTests.test_nodal_solution_and_power) ... ok
+test_superposition (test_network.NetworkTests.test_superposition) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.078s
+
+OK
