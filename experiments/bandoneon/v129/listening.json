@@ -1,0 +1,13 @@
+{
+  "gain": 8.148596689729843,
+  "cases": [
+    "A_original",
+    "B_preferred_EQ",
+    "D_direction"
+  ],
+  "dry_seconds": 8.8190625,
+  "room_seconds": 10.269041666666666,
+  "gap_seconds": 0.65,
+  "room": "same synthetic IR as v125/v126",
+  "diagnostics": "all stored mechanical and pressure diagnostic arrays exactly equal"
+}

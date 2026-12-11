@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "path": "experiments/bandoneon/v129/compare_musical.py",
+      "git_blob": "aedbfdafc47461e673acd966dbf1d242a441a0bf",
+      "bytes": 2513
+    },
+    {
+      "path": "experiments/bandoneon/v129/complete.py",
+      "git_blob": "b28446dd9fe01e64688cd83efc00b10feb9e084e",
+      "bytes": 586
+    },
+    {
+      "path": "experiments/bandoneon/v129/contraction_kernel.py",
+      "git_blob": "8e1b70eeda55e60e9a68502d45ab2f36bb832319",
+      "bytes": 4731
+    },
+    {
+      "path": "experiments/bandoneon/v129/contraction_trial.py",
+      "git_blob": "3d01a22823995e0e7f20356c66aa04ed8dfe184f",
+      "bytes": 3703
+    },
+    {
+      "path": "experiments/bandoneon/v129/direction_kernel.py",
+      "git_blob": "93885eab6406aec230068ac1a095f479c6ca9014",
+      "bytes": 5266
+    },
+    {
+      "path": "experiments/bandoneon/v129/direction_stateful.py",
+      "git_blob": "0af03775683a4363d77e19f9d8d30939757cb640",
+      "bytes": 13712
+    },
+    {
+      "path": "experiments/bandoneon/v129/experiment.py",
+      "git_blob": "626591c4f5310bcd2a7eeb73eecd35743224bf99",
+      "bytes": 3598
+    },
+    {
+      "path": "experiments/bandoneon/v129/geometry_kernel.py",
+      "git_blob": "922ff45b5578898f045e91670b080169792e9eb7",
+      "bytes": 4595
+    },
+    {
+      "path": "experiments/bandoneon/v129/make_kernel.py",
+      "git_blob": "4bea23fefabfd074b64c860be87b901652d100ec",
+      "bytes": 1171
+    },
+    {
+      "path": "experiments/bandoneon/v129/make_transfer.py",
+      "git_blob": "466c759d5203bd5b7f3a091f0a5093909c210b0a",
+      "bytes": 1344
+    },
+    {
+      "path": "experiments/bandoneon/v129/musical_direction.py",
+      "git_blob": "48c3f3ce865fed18a05ac4982062486a5e02281f",
+      "bytes": 7275
+    },
+    {
+      "path": "experiments/bandoneon/v129/trial.py",
+      "git_blob": "bc89d40dc985c2aa9e9803f72ab0e7cb97f3862b",
+      "bytes": 5109
+    },
+    {
+      "path": "experiments/bandoneon/v129/README.md",
+      "git_blob": "b22a0ac4f0ebac5c13cd51c5a5f39f553e5f3480",
+      "bytes": 5677
+    },
+    {
+      "path": "experiments/bandoneon/v129/d2_parameters.json",
+      "git_blob": "fba3040b189cecf583bc8654361a4bbc56b494fb",
+      "bytes": 5424
+    },
+    {
+      "path": "experiments/bandoneon/v129/screen/summary.csv",
+      "git_blob": "79416883ec6e1303338a186c360b4e8c58e9f89f",
+      "bytes": 58444
+    },
+    {
+      "path": "experiments/bandoneon/v129/confirm/summary.csv",
+      "git_blob": "c47301ba0940c26d3155298ef935fea1a8df30d1",
+      "bytes": 29365
+    },
+    {
+      "path": "experiments/bandoneon/v129/contraction96_complete.csv",
+      "git_blob": "5ad5b184df68435125e8774b409f5ed903ae2ee6",
+      "bytes": 4972
+    },
+    {
+      "path": "experiments/bandoneon/v129/contraction192_complete.csv",
+      "git_blob": "db54e2ff3ac0c8a8a5426e2aeef4cbd0eb724749",
+      "bytes": 3034
+    },
+    {
+      "path": "experiments/bandoneon/v129/musical_spectrum.csv",
+      "git_blob": "d031abe7a7a67ad2b513e77608744e480c6fe239",
+      "bytes": 1802
+    },
+    {
+      "path": "experiments/bandoneon/v129/musical/C_tuned_summary.json",
+      "git_blob": "0cacd40d188685a2b33e75db7f2fe5410468bc4e",
+      "bytes": 583
+    },
+    {
+      "path": "experiments/bandoneon/v129/listening.json",
+      "git_blob": "3e9210f64bdbfeb9662730e46b121b70ce2c6ff6",
+      "bytes": 327
+    }
+  ]
+}
