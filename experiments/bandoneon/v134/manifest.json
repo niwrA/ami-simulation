@@ -1,0 +1,18 @@
+{
+  "README.md": "01fb396a37527aa836c3affeccbbc512ea0596c0dd4332f93874c9e692c19db0",
+  "edge_kernel.py": "648e51c748fe1e1367993ebe7be30a18783fee2bec461b3d400c3e9e35f14421",
+  "experiment.py": "64a44ea0907e9c4d8857281feacd945152183d9d9623c56c9112e18b3926117c",
+  "compare.py": "833cd6684c009d8a735dac45ed25d65692d6941b65f46be8f1298d23d9dd6422",
+  "trial.py": "066e833b35b7bed18556b47d6a123ce3446c0786b5b6ae52d75ef2dd2858f58a",
+  "geometry_kernel.py": "0bc29755319ce0c2aa19c84230749b9437d501e9652d6d31ed3a9ae5f8aa6818",
+  "d2_parameters.json": "e9be78288d797999ba9f3111373b48819b4960c782e41e3307c301091e089f27",
+  "v130/contraction_kernel.py": "8e9a8ff7b353508f783db63a806fa2a954a75e87f63d092972733e24e1b1343e",
+  "screen/summary.csv": "e9b72a89299a4200e5ea1073c175550898a37e2a4383a69ce817fb30073592b1",
+  "screen/harmonics.csv": "fcdb6b3f47589d01b54aa8bd384574e5d2764c4a2b0892215ce9842ddaab875c",
+  "screen/absolute_band_gain.csv": "6b19667e12467e378e9372bdf03d65b5bcddbd84a0596a098897058c898a436a",
+  "screen/reference_fit_aggregate.csv": "e8753b695c78b54480221ef025250a4c0ff0ab5bc87f7286bd2b96eb7d9a3be5",
+  "confirm/summary.csv": "83cafc59696f2bbb971c92980bf3b4c4f319908214d875e54d862b863f1603ee",
+  "confirm/harmonics.csv": "33ea9aa2f78aaa399e7c9c9bad6044c646db7019a8c1ef97d7c0d3bd4a387fc9",
+  "confirm/absolute_band_gain.csv": "e835f3ac41037ee04919ab8f4d31d79559441447d9308812245c5b32c1e62583",
+  "confirm/reference_fit_aggregate.csv": "15160f14dfa3201a2c1be1215cbdfe8fbddea06dcfa34a2d7821c5637d9eab95"
+}
