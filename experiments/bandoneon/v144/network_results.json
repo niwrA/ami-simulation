@@ -1,0 +1,813 @@
+[
+  {
+    "length": 0.04,
+    "cells": 10,
+    "modes": {
+      "v143": {
+        "peaks": [
+          [
+            1356.0,
+            20.464736804050663
+          ],
+          [
+            4816.0,
+            26.110670403669744
+          ]
+        ],
+        "minimumRealInputImpedance": 9742.473824517736
+      },
+      "rational": {
+        "peaks": [
+          [
+            1354.0,
+            20.26501042848475
+          ],
+          [
+            4808.0,
+            24.222601390904362
+          ]
+        ],
+        "minimumRealInputImpedance": 14898.04830267588
+      },
+      "exact": {
+        "peaks": [
+          [
+            1354.0,
+            20.264625029743808
+          ],
+          [
+            4808.0,
+            24.220053669343745
+          ]
+        ],
+        "minimumRealInputImpedance": 14902.022991429845
+      }
+    },
+    "gainRmsErrorDb": 0.00023947828736028693,
+    "gainMaximumErrorDb": 0.00279675323047357,
+    "lossAtHz": {
+      "73.416": {
+        "v143": {
+          "seriesRealPerCell": 377.1079771573808,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 105.23430574071719,
+          "shuntRealPerCell": 5.986633284836749e-11
+        },
+        "exact": {
+          "seriesRealPerCell": 105.4656980535783,
+          "shuntRealPerCell": 5.981912097388181e-11
+        }
+      },
+      "734.16": {
+        "v143": {
+          "seriesRealPerCell": 377.1079771573808,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 326.76851682221996,
+          "shuntRealPerCell": 1.9102460692724707e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 326.3754411148592,
+          "shuntRealPerCell": 1.9082674667009878e-10
+        }
+      },
+      "1615.152": {
+        "v143": {
+          "seriesRealPerCell": 377.1079771573808,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 482.19586952042664,
+          "shuntRealPerCell": 2.829006794311843e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 482.51443841878273,
+          "shuntRealPerCell": 2.834123391080255e-10
+        }
+      },
+      "4000": {
+        "v143": {
+          "seriesRealPerCell": 377.1079771573808,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 756.5938415251522,
+          "shuntRealPerCell": 4.47143348386255e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 757.465693919193,
+          "shuntRealPerCell": 4.4644703389264785e-10
+        }
+      },
+      "8000": {
+        "v143": {
+          "seriesRealPerCell": 377.1079771573808,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 1071.204207263109,
+          "shuntRealPerCell": 6.308277620207426e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 1069.8704684390866,
+          "shuntRealPerCell": 6.316887576698529e-10
+        }
+      }
+    }
+  },
+  {
+    "length": 0.08,
+    "cells": 20,
+    "modes": {
+      "v143": {
+        "peaks": [
+          [
+            934.0,
+            24.505777154617824
+          ],
+          [
+            2830.0,
+            25.421153705809356
+          ],
+          [
+            4776.0,
+            26.598643138237932
+          ],
+          [
+            6756.0,
+            27.510879130014718
+          ]
+        ],
+        "minimumRealInputImpedance": 33736.11224500401
+      },
+      "rational": {
+        "peaks": [
+          [
+            928.0,
+            24.085361374337797
+          ],
+          [
+            2820.0,
+            23.88436451608113
+          ],
+          [
+            4766.0,
+            23.581789286456555
+          ],
+          [
+            6740.0,
+            22.665081873527217
+          ]
+        ],
+        "minimumRealInputImpedance": 65880.43743448214
+      },
+      "exact": {
+        "peaks": [
+          [
+            928.0,
+            24.084757632909508
+          ],
+          [
+            2820.0,
+            23.88119291946254
+          ],
+          [
+            4766.0,
+            23.58590570182752
+          ],
+          [
+            6740.0,
+            22.669232680068557
+          ]
+        ],
+        "minimumRealInputImpedance": 65879.97247831082
+      }
+    },
+    "gainRmsErrorDb": 0.0006610101040387377,
+    "gainMaximumErrorDb": 0.005474827277215155,
+    "lossAtHz": {
+      "73.416": {
+        "v143": {
+          "seriesRealPerCell": 1066.6224315501026,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 302.6077798496396,
+          "shuntRealPerCell": 4.2045171950352604e-11
+        },
+        "exact": {
+          "seriesRealPerCell": 302.22386420170193,
+          "shuntRealPerCell": 4.207259267796957e-11
+        }
+      },
+      "734.16": {
+        "v143": {
+          "seriesRealPerCell": 1066.6224315501026,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 925.7902986339442,
+          "shuntRealPerCell": 1.3462820595340173e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 926.9680258120321,
+          "shuntRealPerCell": 1.3471013955417862e-10
+        }
+      },
+      "1615.152": {
+        "v143": {
+          "seriesRealPerCell": 1066.6224315501026,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 1369.332963852567,
+          "shuntRealPerCell": 2.0048746392598321e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 1368.5832975205851,
+          "shuntRealPerCell": 2.0017821589602245e-10
+        }
+      },
+      "4000": {
+        "v143": {
+          "seriesRealPerCell": 1066.6224315501026,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 2148.755281991781,
+          "shuntRealPerCell": 3.1495191630571047e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 2146.2534534822526,
+          "shuntRealPerCell": 3.1546128701341236e-10
+        }
+      },
+      "8000": {
+        "v143": {
+          "seriesRealPerCell": 1066.6224315501026,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 3026.375366100609,
+          "shuntRealPerCell": 4.47143348386255e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 3029.862775676772,
+          "shuntRealPerCell": 4.4644703389264785e-10
+        }
+      }
+    }
+  },
+  {
+    "length": 0.12,
+    "cells": 30,
+    "modes": {
+      "v143": {
+        "peaks": [
+          [
+            674.0,
+            26.564380476232028
+          ],
+          [
+            2022.0,
+            26.678183568219872
+          ],
+          [
+            3370.0,
+            26.89287915940593
+          ],
+          [
+            4718.0,
+            27.12156320155485
+          ],
+          [
+            6064.0,
+            27.31959073948842
+          ],
+          [
+            7402.0,
+            27.442117075201203
+          ]
+        ],
+        "minimumRealInputImpedance": 73123.2437865644
+      },
+      "rational": {
+        "peaks": [
+          [
+            668.0,
+            26.07671009742427
+          ],
+          [
+            2012.0,
+            24.60542766823761
+          ],
+          [
+            3358.0,
+            23.64785124915731
+          ],
+          [
+            4704.0,
+            22.762851219253495
+          ],
+          [
+            6046.0,
+            21.818656950499093
+          ],
+          [
+            7384.0,
+            20.79325858798381
+          ]
+        ],
+        "minimumRealInputImpedance": 103499.97335964139
+      },
+      "exact": {
+        "peaks": [
+          [
+            668.0,
+            26.07930452321068
+          ],
+          [
+            2012.0,
+            24.609379646864305
+          ],
+          [
+            3358.0,
+            23.644045707197154
+          ],
+          [
+            4704.0,
+            22.757122853378284
+          ],
+          [
+            6046.0,
+            21.819852228898174
+          ],
+          [
+            7384.0,
+            20.80116331548686
+          ]
+        ],
+        "minimumRealInputImpedance": 103505.0147077648
+      }
+    },
+    "gainRmsErrorDb": 0.001102736448123778,
+    "gainMaximumErrorDb": 0.008272886503515764,
+    "lossAtHz": {
+      "73.416": {
+        "v143": {
+          "seriesRealPerCell": 1959.5105291283214,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 560.5007990735307,
+          "shuntRealPerCell": 3.4220688547920356e-11
+        },
+        "exact": {
+          "seriesRealPerCell": 560.800976225138,
+          "shuntRealPerCell": 3.421026615756527e-11
+        }
+      },
+      "734.16": {
+        "v143": {
+          "seriesRealPerCell": 1959.5105291283214,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 1708.233954972226,
+          "shuntRealPerCell": 1.1006948408415867e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 1708.3769529643778,
+          "shuntRealPerCell": 1.0984945722201076e-10
+        }
+      },
+      "1615.152": {
+        "v143": {
+          "seriesRealPerCell": 1959.5105291283214,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 2522.8556972816687,
+          "shuntRealPerCell": 1.631034857615487e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 2519.653042501853,
+          "shuntRealPerCell": 1.6330406145883815e-10
+        }
+      },
+      "4000": {
+        "v143": {
+          "seriesRealPerCell": 1959.5105291283214,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 3940.9623064075863,
+          "shuntRealPerCell": 2.572750368470116e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 3948.3070159495264,
+          "shuntRealPerCell": 2.574324033397079e-10
+        }
+      },
+      "8000": {
+        "v143": {
+          "seriesRealPerCell": 1959.5105291283214,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 5581.5815752950675,
+          "shuntRealPerCell": 3.6462221239290876e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 5571.592147066803,
+          "shuntRealPerCell": 3.6438187320382116e-10
+        }
+      }
+    }
+  },
+  {
+    "length": 0.16,
+    "cells": 40,
+    "modes": {
+      "v143": {
+        "peaks": [
+          [
+            520.0,
+            27.18330191030924
+          ],
+          [
+            1558.0,
+            27.184908283744498
+          ],
+          [
+            2596.0,
+            27.19682831356743
+          ],
+          [
+            3630.0,
+            27.19636032426719
+          ],
+          [
+            4662.0,
+            27.176710325688383
+          ],
+          [
+            5686.0,
+            27.164120809185704
+          ],
+          [
+            6706.0,
+            27.11629273825544
+          ],
+          [
+            7716.0,
+            27.052970481058388
+          ]
+        ],
+        "minimumRealInputImpedance": 124711.71083351783
+      },
+      "rational": {
+        "peaks": [
+          [
+            514.0,
+            26.888449012773993
+          ],
+          [
+            1548.0,
+            24.70419603585395
+          ],
+          [
+            2582.0,
+            23.395084698159376
+          ],
+          [
+            3616.0,
+            22.39233295989257
+          ],
+          [
+            4644.0,
+            21.521050285021545
+          ],
+          [
+            5668.0,
+            20.690770804854886
+          ],
+          [
+            6684.0,
+            19.881115088505034
+          ],
+          [
+            7694.0,
+            19.066077796991113
+          ]
+        ],
+        "minimumRealInputImpedance": 107596.42174563308
+      },
+      "exact": {
+        "peaks": [
+          [
+            514.0,
+            26.88723257066104
+          ],
+          [
+            1548.0,
+            24.69952302750404
+          ],
+          [
+            2582.0,
+            23.40083256935371
+          ],
+          [
+            3616.0,
+            22.39397378125425
+          ],
+          [
+            4644.0,
+            21.514472522343425
+          ],
+          [
+            5668.0,
+            20.68175645586852
+          ],
+          [
+            6684.0,
+            19.87517056801778
+          ],
+          [
+            7694.0,
+            19.066152290239813
+          ]
+        ],
+        "minimumRealInputImpedance": 107601.29555655336
+      }
+    },
+    "gainRmsErrorDb": 0.0015069318711526097,
+    "gainMaximumErrorDb": 0.009131311402999387,
+    "lossAtHz": {
+      "73.416": {
+        "v143": {
+          "seriesRealPerCell": 3016.8638172590463,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 870.8741850665133,
+          "shuntRealPerCell": 2.9587201754703485e-11
+        },
+        "exact": {
+          "seriesRealPerCell": 870.7062531869941,
+          "shuntRealPerCell": 2.952319934262852e-11
+        }
+      },
+      "734.16": {
+        "v143": {
+          "seriesRealPerCell": 3016.8638172590463,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 2642.2253233034585,
+          "shuntRealPerCell": 9.50938291711327e-11
+        },
+        "exact": {
+          "seriesRealPerCell": 2637.280590342253,
+          "shuntRealPerCell": 9.50294823316034e-11
+        }
+      },
+      "1615.152": {
+        "v143": {
+          "seriesRealPerCell": 3016.8638172590463,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 3883.339634152057,
+          "shuntRealPerCell": 1.4114842671258077e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 3886.286478605809,
+          "shuntRealPerCell": 1.413226520075851e-10
+        }
+      },
+      "4000": {
+        "v143": {
+          "seriesRealPerCell": 3016.8638172590463,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 6078.561832881163,
+          "shuntRealPerCell": 2.2317666155496225e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 6085.816482114488,
+          "shuntRealPerCell": 2.2284028122529544e-10
+        }
+      },
+      "8000": {
+        "v143": {
+          "seriesRealPerCell": 3016.8638172590463,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 8595.021127967124,
+          "shuntRealPerCell": 3.1495191630571047e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 8585.01381392901,
+          "shuntRealPerCell": 3.1546128701341236e-10
+        }
+      }
+    }
+  },
+  {
+    "length": 0.16,
+    "cells": 80,
+    "modes": {
+      "v143": {
+        "peaks": [
+          [
+            516.0,
+            27.163966359442146
+          ],
+          [
+            1550.0,
+            27.189108038954167
+          ],
+          [
+            2584.0,
+            27.225257408588995
+          ],
+          [
+            3620.0,
+            27.266692060194984
+          ],
+          [
+            4656.0,
+            27.311385142707174
+          ],
+          [
+            5694.0,
+            27.32849300647954
+          ],
+          [
+            6732.0,
+            27.3325047440947
+          ],
+          [
+            7770.0,
+            27.308669217676762
+          ]
+        ],
+        "minimumRealInputImpedance": 118537.38374988482
+      },
+      "rational": {
+        "peaks": [
+          [
+            510.0,
+            26.868579340102585
+          ],
+          [
+            1540.0,
+            24.69960246206382
+          ],
+          [
+            2572.0,
+            23.38781382520166
+          ],
+          [
+            3604.0,
+            22.37514740667055
+          ],
+          [
+            4638.0,
+            21.47761878794352
+          ],
+          [
+            5674.0,
+            20.628974424644912
+          ],
+          [
+            6710.0,
+            19.79337710901572
+          ],
+          [
+            7748.0,
+            18.96186121658363
+          ]
+        ],
+        "minimumRealInputImpedance": 107693.83090696641
+      },
+      "exact": {
+        "peaks": [
+          [
+            510.0,
+            26.866806140512892
+          ],
+          [
+            1540.0,
+            24.694894748501753
+          ],
+          [
+            2572.0,
+            23.393711486860617
+          ],
+          [
+            3604.0,
+            22.37726020101576
+          ],
+          [
+            4638.0,
+            21.47111878499318
+          ],
+          [
+            5674.0,
+            20.61969006600942
+          ],
+          [
+            6710.0,
+            19.7873997751419
+          ],
+          [
+            7748.0,
+            18.962392577622637
+          ]
+        ],
+        "minimumRealInputImpedance": 107698.76716532554
+      }
+    },
+    "gainRmsErrorDb": 0.0015270967465797775,
+    "gainMaximumErrorDb": 0.009359967061570273,
+    "lossAtHz": {
+      "73.416": {
+        "v143": {
+          "seriesRealPerCell": 1508.4319086295232,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 435.43709253325665,
+          "shuntRealPerCell": 1.4793600877351742e-11
+        },
+        "exact": {
+          "seriesRealPerCell": 435.35312659349705,
+          "shuntRealPerCell": 1.476159967131426e-11
+        }
+      },
+      "734.16": {
+        "v143": {
+          "seriesRealPerCell": 1508.4319086295232,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 1321.1126616517292,
+          "shuntRealPerCell": 4.754691458556635e-11
+        },
+        "exact": {
+          "seriesRealPerCell": 1318.6402951711266,
+          "shuntRealPerCell": 4.75147411658017e-11
+        }
+      },
+      "1615.152": {
+        "v143": {
+          "seriesRealPerCell": 1508.4319086295232,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 1941.6698170760285,
+          "shuntRealPerCell": 7.057421335629038e-11
+        },
+        "exact": {
+          "seriesRealPerCell": 1943.1432393029045,
+          "shuntRealPerCell": 7.066132600379255e-11
+        }
+      },
+      "4000": {
+        "v143": {
+          "seriesRealPerCell": 1508.4319086295232,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 3039.2809164405817,
+          "shuntRealPerCell": 1.1158833077748112e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 3042.908241057244,
+          "shuntRealPerCell": 1.1142014061264772e-10
+        }
+      },
+      "8000": {
+        "v143": {
+          "seriesRealPerCell": 1508.4319086295232,
+          "shuntRealPerCell": 0.0
+        },
+        "rational": {
+          "seriesRealPerCell": 4297.510563983562,
+          "shuntRealPerCell": 1.5747595815285524e-10
+        },
+        "exact": {
+          "seriesRealPerCell": 4292.506906964505,
+          "shuntRealPerCell": 1.5773064350670618e-10
+        }
+      }
+    }
+  }
+]
