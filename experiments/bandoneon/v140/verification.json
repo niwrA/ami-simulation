@@ -1,0 +1,30 @@
+{
+  "algebraicTests": 10000,
+  "worstAbsoluteIdentityResidual": 3.1763735522036263e-22,
+  "shortCoupledRuns": [
+    {
+      "variant": "paired",
+      "maxEq": 3.749026478150341e-12,
+      "energyResidual": -1.2482205481896547e-13,
+      "geometryWork": 0.00005416403619283167,
+      "empiricalWork": 0.000011395908202533622,
+      "reciprocalEmpiricalWork": 0
+    },
+    {
+      "variant": "paired-no-empirical",
+      "maxEq": 3.857959375574982e-12,
+      "energyResidual": -3.3934446507129234e-13,
+      "geometryWork": 0.00006208764702841367,
+      "empiricalWork": 0,
+      "reciprocalEmpiricalWork": 0
+    },
+    {
+      "variant": "paired-balanced-empirical",
+      "maxEq": 3.3112000918933403e-12,
+      "energyResidual": -9.16660546296591e-14,
+      "geometryWork": 0.00001262212683648303,
+      "empiricalWork": -0.000008415378181610053,
+      "reciprocalEmpiricalWork": -0.000008415378181609795
+    }
+  ]
+}
