@@ -1,0 +1,143 @@
+{
+  "quadratureCases": 257,
+  "maxError": [
+    0.00000159093320228898,
+    0.00012810639711702265,
+    0
+  ],
+  "maxRelative": [
+    0.0000073312990022714664,
+    0.000012433354833276288,
+    0
+  ],
+  "legacyWaveformMaxAbsoluteDifference": {
+    "mom0": 0,
+    "mom1": 0,
+    "out": 0,
+    "xx0": 0,
+    "xx1": 0,
+    "pressure": 0
+  },
+  "shortRuns": [
+    {
+      "variant": "legacy",
+      "face": "steady",
+      "solver": {
+        "tol": 1e-9,
+        "maxIterations": 4,
+        "meanIterations": 2.3718055555555555,
+        "maxUpdate": 9.906523246172584e-10,
+        "maxEq": 3.3195181603495882e-12,
+        "N": 14400
+      },
+      "energyResidual": -1.0380948487972996e-13,
+      "faceDiagnostics": {
+        "face": "steady",
+        "reverseFraction": 0,
+        "minRatio": 0.014585348225876264,
+        "maxRatio": 0.5453435908824782,
+        "maxFaceCorrectionPa": 550.7924240653457
+      }
+    },
+    {
+      "variant": "legacy",
+      "face": "full",
+      "solver": {
+        "tol": 1e-9,
+        "maxIterations": 4,
+        "meanIterations": 2.3715972222222224,
+        "maxUpdate": 9.984277085095529e-10,
+        "maxEq": 3.1094304075995892e-12,
+        "N": 14400
+      },
+      "energyResidual": -9.618334232373849e-14,
+      "faceDiagnostics": {
+        "face": "full",
+        "reverseFraction": 0,
+        "minRatio": 0.014585348225876264,
+        "maxRatio": 0.5283630432027807,
+        "maxFaceCorrectionPa": 478.3237676553737
+      }
+    },
+    {
+      "variant": "legacy",
+      "face": "relative",
+      "solver": {
+        "tol": 1e-9,
+        "maxIterations": 4,
+        "meanIterations": 2.3696527777777776,
+        "maxUpdate": 9.962295735022053e-10,
+        "maxEq": 2.8753553982241443e-12,
+        "N": 14400
+      },
+      "energyResidual": -2.4872180595485183e-14,
+      "faceDiagnostics": {
+        "face": "relative",
+        "reverseFraction": 0,
+        "minRatio": 0.014585348225876264,
+        "maxRatio": 0.4423656347751007,
+        "maxFaceCorrectionPa": 34.17897779702997
+      }
+    },
+    {
+      "variant": "hybrid",
+      "face": "steady",
+      "solver": {
+        "tol": 1e-9,
+        "maxIterations": 7,
+        "meanIterations": 2.8297916666666665,
+        "maxUpdate": 9.973142103825161e-10,
+        "maxEq": 7.80054920657136e-12,
+        "N": 14400
+      },
+      "energyResidual": 1.2024962189188804e-13,
+      "faceDiagnostics": {
+        "face": "steady",
+        "reverseFraction": 0,
+        "minRatio": 0.014585348225876926,
+        "maxRatio": 0.4280885704898132,
+        "maxFaceCorrectionPa": 381.6393022728144
+      }
+    },
+    {
+      "variant": "hybrid",
+      "face": "full",
+      "solver": {
+        "tol": 1e-9,
+        "maxIterations": 7,
+        "meanIterations": 2.8366666666666664,
+        "maxUpdate": 9.993687734993761e-10,
+        "maxEq": 7.844114580102257e-12,
+        "N": 14400
+      },
+      "energyResidual": 8.262856544816177e-14,
+      "faceDiagnostics": {
+        "face": "full",
+        "reverseFraction": 0,
+        "minRatio": 0.014585348225877303,
+        "maxRatio": 0.42808856974352233,
+        "maxFaceCorrectionPa": 379.29578872403914
+      }
+    },
+    {
+      "variant": "hybrid",
+      "face": "relative",
+      "solver": {
+        "tol": 1e-9,
+        "maxIterations": 7,
+        "meanIterations": 2.865902777777778,
+        "maxUpdate": 9.996994551619842e-10,
+        "maxEq": 8.463545704551211e-12,
+        "N": 14400
+      },
+      "energyResidual": -2.8015334193123853e-13,
+      "faceDiagnostics": {
+        "face": "relative",
+        "reverseFraction": 0,
+        "minRatio": 0.014585348225876264,
+        "maxRatio": 0.47139855996728325,
+        "maxFaceCorrectionPa": 35.95352643992976
+      }
+    }
+  ]
+}
