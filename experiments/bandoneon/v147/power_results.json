@@ -1,0 +1,278 @@
+[
+  {
+    "caseName": "baseline",
+    "fs": 192000,
+    "pressure": 650,
+    "duration": 1.6,
+    "windowStart": 1,
+    "windowEnd": 1.6,
+    "jetMultiplier": 1,
+    "dragMultiplier": 1,
+    "parity": true,
+    "powerMicrowatts": [
+      {
+        "pressureWork": 243.64165409961922,
+        "jetWork": 1338.5596225754414,
+        "dragLoss": 955.7390874431121,
+        "modalLoss": 630.216344534813,
+        "deltaE": -3.754155305598505,
+        "closure": 2.734072079846328e-09,
+        "B1MeanMm": -0.4732949293048132,
+        "B1RmsMm": 1.8296149613530777,
+        "B1PeakMm": 3.0614435711093235
+      },
+      {
+        "pressureWork": 75.62513423907137,
+        "jetWork": 746.7967274541653,
+        "dragLoss": 672.0715608333602,
+        "modalLoss": 152.83007755721934,
+        "deltaE": -2.479776704551189,
+        "closure": 7.208332597485878e-09,
+        "B1MeanMm": -0.36486382237196446,
+        "B1RmsMm": 0.6864482578248865,
+        "B1PeakMm": 1.3960840630521245
+      }
+    ],
+    "totalMicrowatts": {
+      "pressureWork": 319.2667883386906,
+      "jetWork": 2085.356350029607,
+      "dragLoss": 1627.8106482764724,
+      "modalLoss": 783.0464220920323,
+      "deltaE": -6.233932010149694,
+      "closure": 9.942404677332206e-09
+    },
+    "windowGeometryJ": 0.004299162556510642,
+    "windowGeometryAbsJ": 0.012196462952225264,
+    "solver": {
+      "tol": 1e-09,
+      "maxIterations": 4,
+      "meanIterations": 3.6618717447916667,
+      "maxUpdate": 9.999645271818737e-10,
+      "maxEq": 1.918911911313881e-12,
+      "N": 307200
+    },
+    "energy": {
+      "sourceWork": 0.7017188537349764,
+      "inletLoss": 0.2008623917172958,
+      "outletLoss": 0.11358906215214569,
+      "jetLoss": 0.3970045843222935,
+      "reedLoss": 0.003419763143551045,
+      "jetForceWork": 0.0030733742192938208,
+      "closureLoss": 0,
+      "geometryWork": 0.010465653843571397,
+      "geometryAbs": 0.02944305750006178,
+      "finalEnergy": 0.00038208046209852863,
+      "energyResidualSum": -4.639660337910302e-13,
+      "maxFixedEnergy": 1.52574191904345e-16,
+      "wholeRunResidual": -4.570588699182032e-13
+    },
+    "peakModalCoordinateOverLength": 0.07653612848670698
+  },
+  {
+    "caseName": "baseline",
+    "fs": 96000,
+    "pressure": 650,
+    "duration": 1.6,
+    "windowStart": 1,
+    "windowEnd": 1.6,
+    "jetMultiplier": 1,
+    "dragMultiplier": 1,
+    "parity": true,
+    "powerMicrowatts": [
+      {
+        "pressureWork": 244.1297269522571,
+        "jetWork": 1336.07345987911,
+        "dragLoss": 955.607633429419,
+        "modalLoss": 628.3160372500633,
+        "deltaE": -3.720483846221018,
+        "closure": -1.8943322466213885e-09,
+        "B1MeanMm": -0.4732840742919462,
+        "B1RmsMm": 1.8298339518658122,
+        "B1PeakMm": 3.0616824866217507
+      },
+      {
+        "pressureWork": 75.96635482269187,
+        "jetWork": 746.9871814529439,
+        "dragLoss": 672.3439896334495,
+        "modalLoss": 152.83086581154112,
+        "deltaE": -2.2213191736518554,
+        "closure": 4.297012967668934e-09,
+        "B1MeanMm": -0.36486295690406295,
+        "B1RmsMm": 0.6864858175016434,
+        "B1PeakMm": 1.3961075313642313
+      }
+    ],
+    "totalMicrowatts": {
+      "pressureWork": 320.09608177494897,
+      "jetWork": 2083.060641332054,
+      "dragLoss": 1627.9516230628685,
+      "modalLoss": 781.1469030616045,
+      "deltaE": -5.941803019872873,
+      "closure": 2.4026807210475454e-09
+    },
+    "windowGeometryJ": 0.004297422840100238,
+    "windowGeometryAbsJ": 0.012194924763358178,
+    "solver": {
+      "tol": 1e-09,
+      "maxIterations": 5,
+      "meanIterations": 4.126009114583334,
+      "maxUpdate": 9.99975926715968e-10,
+      "maxEq": 5.536400615735459e-12,
+      "N": 153600
+    },
+    "energy": {
+      "sourceWork": 0.7017113518648403,
+      "inletLoss": 0.20087537308760453,
+      "outletLoss": 0.11359360906357131,
+      "jetLoss": 0.3969737177847176,
+      "reedLoss": 0.0034168082513619347,
+      "jetForceWork": 0.0030696894522150627,
+      "closureLoss": 0,
+      "geometryWork": 0.010460564823740137,
+      "geometryAbs": 0.029441073762455163,
+      "finalEnergy": 0.00038209795456876965,
+      "energyResidualSum": 1.0389888269603164e-12,
+      "maxFixedEnergy": 8.665770413721112e-16,
+      "wholeRunResidual": 1.0285301798619584e-12
+    },
+    "peakModalCoordinateOverLength": 0.07654224973664872
+  },
+  {
+    "caseName": "noDrag",
+    "fs": 96000,
+    "pressure": 650,
+    "duration": 1.6,
+    "windowStart": 1,
+    "windowEnd": 1.6,
+    "jetMultiplier": 1,
+    "dragMultiplier": 0,
+    "parity": null,
+    "powerMicrowatts": [
+      {
+        "pressureWork": 1495.0451996856898,
+        "jetWork": 2984.878037730119,
+        "dragLoss": 0,
+        "modalLoss": 4195.270267567104,
+        "deltaE": 284.65296983867364,
+        "closure": 1.003110128294793e-08,
+        "B1MeanMm": -0.2518963803574015,
+        "B1RmsMm": 4.597750485903881,
+        "B1PeakMm": 6.954103589130046
+      },
+      {
+        "pressureWork": 4753.896937295832,
+        "jetWork": 8480.39164865773,
+        "dragLoss": 0,
+        "modalLoss": 12832.356340982053,
+        "deltaE": 401.932244994032,
+        "closure": -2.2524659470946062e-08,
+        "B1MeanMm": -0.23999499107429934,
+        "B1RmsMm": 5.1212143966196715,
+        "B1PeakMm": 7.7547526774617745
+      }
+    ],
+    "totalMicrowatts": {
+      "pressureWork": 6248.942136981522,
+      "jetWork": 11465.269686387848,
+      "dragLoss": 0,
+      "modalLoss": 17027.62660854916,
+      "deltaE": 686.5852148327056,
+      "closure": -1.2493558187998133e-08
+    },
+    "windowGeometryJ": 0.03791725684667638,
+    "windowGeometryAbsJ": 0.050423756325143884,
+    "solver": {
+      "tol": 1e-09,
+      "maxIterations": 6,
+      "meanIterations": 4.5597135416666665,
+      "maxUpdate": 9.99989479243124e-10,
+      "maxEq": 5.449492385123378e-12,
+      "N": 153600
+    },
+    "energy": {
+      "sourceWork": 1.1555660457900645,
+      "inletLoss": 0.5181527988359684,
+      "outletLoss": 0.26109118129031167,
+      "jetLoss": 0.4407380158566529,
+      "reedLoss": 0.017259942532935182,
+      "jetForceWork": 0.014930667451332237,
+      "closureLoss": 0,
+      "geometryWork": 0.07051355387531229,
+      "geometryAbs": 0.09828823112176031,
+      "finalEnergy": 0.003768328602502193,
+      "energyResidualSum": 1.64587927004102e-12,
+      "maxFixedEnergy": 8.134450998105723e-16,
+      "wholeRunResidual": 1.6613425045386432e-12
+    },
+    "peakModalCoordinateOverLength": 0.207684536736131
+  },
+  {
+    "caseName": "noJet",
+    "fs": 96000,
+    "pressure": 650,
+    "duration": 1.6,
+    "windowStart": 1,
+    "windowEnd": 1.6,
+    "jetMultiplier": 0,
+    "dragMultiplier": 1,
+    "parity": null,
+    "powerMicrowatts": [
+      {
+        "pressureWork": 138.73641226089512,
+        "jetWork": 0,
+        "dragLoss": 0.9481674106357731,
+        "modalLoss": 177.74639075569868,
+        "deltaE": -39.958145905870865,
+        "closure": 4.3154102513653925e-10,
+        "B1MeanMm": -0.3986151413439927,
+        "B1RmsMm": 1.059965789020228,
+        "B1PeakMm": 1.877304024462115
+      },
+      {
+        "pressureWork": 31.878799027522696,
+        "jetWork": 0,
+        "dragLoss": 2.9564005873358523,
+        "modalLoss": 31.099835691974423,
+        "deltaE": -2.1774372516527616,
+        "closure": -1.3481882277233126e-10,
+        "B1MeanMm": -0.3107324745439602,
+        "B1RmsMm": 0.4119785300909115,
+        "B1PeakMm": 0.7505418845356786
+      }
+    ],
+    "totalMicrowatts": {
+      "pressureWork": 170.6152112884178,
+      "jetWork": 0,
+      "dragLoss": 3.9045679979716255,
+      "modalLoss": 208.8462264476731,
+      "deltaE": -42.13558315752363,
+      "closure": 2.96722202364208e-10
+    },
+    "windowGeometryJ": 0.0019589747594063725,
+    "windowGeometryAbsJ": 0.008141067838661415,
+    "solver": {
+      "tol": 1e-09,
+      "maxIterations": 5,
+      "meanIterations": 3.8578059895833334,
+      "maxUpdate": 9.998783485204443e-10,
+      "maxEq": 3.709279952635036e-12,
+      "N": 153600
+    },
+    "energy": {
+      "sourceWork": 0.5870232537547319,
+      "inletLoss": 0.11344554191541929,
+      "outletLoss": 0.07173880930822314,
+      "jetLoss": 0.40511456073163665,
+      "reedLoss": 0.00021220621731976095,
+      "jetForceWork": 0,
+      "closureLoss": 0,
+      "geometryWork": 0.003713108959244782,
+      "geometryAbs": 0.016676271175280533,
+      "finalEnergy": 0.00022524454073387333,
+      "energyResidualSum": -6.447767741308109e-13,
+      "maxFixedEnergy": 3.403063821824437e-16,
+      "wholeRunResidual": -6.439428254945839e-13
+    },
+    "peakModalCoordinateOverLength": 0.0469327490448341
+  }
+]

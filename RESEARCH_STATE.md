@@ -1,6 +1,6 @@
 # Research state — 2026-12-21
 
-This supersedes the v0.85-era navigation note without changing the historical experiment notebooks. Latest archived experiment: [v1.46](experiments/bandoneon/v146/README.md). Last listening decision: all recent isolated D2 A/B/C variants are far from a real bandoneon; A is comparatively closest, and earlier experiments sounded better according to the listener. Neither A nor musical F is established as the global best model.
+This supersedes the v0.85-era navigation note without changing the historical experiment notebooks. Latest archived experiment: [v1.47](experiments/bandoneon/v147/README.md) (independent review power audit; no physics change). Last listening decision: all recent isolated D2 A/B/C variants are far from a real bandoneon; A is comparatively closest, and earlier experiments sounded better according to the listener. Neither A nor musical F is established as the global best model.
 
 ## Retained references, not successive replacements
 
@@ -12,7 +12,13 @@ This supersedes the v0.85-era navigation note without changing the historical ex
 
 See [baseline registry](validation/baselines.md) for precise distinctions, input availability and recovery priorities.
 
-## Latest finding
+## Independent physics review follow-up
+
+[v1.47](experiments/bandoneon/v147/README.md) independently reproduced the review on frozen v139, B at commanded 650 Pa, 1.0–1.6 s. At 96 kHz ~86.7% of net modeled reed input work comes from the empirical jet force and ~67.6% of dissipation is threshold drag; at 192 kHz nearly identical. Across the 1.6 s runs the sum of empirical jet work and changing-inertance work is ~3.96 times combined reed dissipation, despite numerical identity closure. Removing either term alone changes amplitude substantially; these are not validated replacements. Preserve the reciprocal pressure/swept-volume pair and coherent integration. The dry beam provenance yields 184.89 mg lower-reed tip mass, with first-mode nominal unloaded frequencies 73.416/146.832 Hz distinct from the stored effective +59.84/+57.67-cent retunes.
+
+Historical v69 already uses similar empirical force/drag and radiation terms, so their presence does not uniquely explain the later sound regression. Prioritize a matched older/newer comparison and independent physical measurement. Do not remove dipolar radiation solely because outlet flow also radiates, or use plate thickness as a universal excursion cutoff. See v147 for the qualifications, literature and controlled measurement plan. No external review text or private data published.
+
+## Listening finding (v1.46)
 
 [v1.46](experiments/bandoneon/v146/README.md) audits early and late windows of 192 kHz raw A/B/C proxies, founder B and commanded 650→350 Pa. Late 4–8 kHz energy fractions (within 0–8 kHz) are 0.093%, 8.174%, 2.547%; centroids 340, 1125, 630 Hz respectively. B oversteers during attack **and sustain**; C does not solve the perceptual regression. Earlier [recorded D2](experiments/bandoneon/v133/README.md) had important harmonics H10 (~734 Hz) and H22 (~1615 Hz). Its recorded broadband energy fractions, pressure, transfer function and absolute SPL are not established. Do not equate higher harmonic medians with improved sound or infer the cause of the perceptual differences from spectral summaries alone.
 

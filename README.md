@@ -9,14 +9,14 @@ Build and experimentally validate an offline high-fidelity reference, quantify t
 ## Start here
 
 - [Research state](RESEARCH_STATE.md): current decisions, open physical questions and retained baselines.
-- [Experiment index](docs/experiments.md): archived notebook directories through v1.46, including earlier prototype history.
+- [Experiment index](docs/experiments.md): archived notebook directories through v1.47, including earlier prototype history.
 - [Historical baselines](validation/baselines.md): musical, articulation and isolated-note candidates; not a single ranking.
 - [Validation protocol](validation/README.md): independent measurements, calibration and holdout rules, comparison metrics.
 - [Reproduction and tests](docs/research/reproduction.md): first executable, checksum-pinned public benchmark, including Node.js.
 - [Research architecture](docs/research/architecture.md): incremental shared implementation and snapshot policy.
 - [Sources](docs/references.md) and [listening lab](docs/listening/README.md): retained synthetic listening examples; original recordings are private.
 
-The latest archived experiment is [v1.46](experiments/bandoneon/v146/README.md), a numerical audit of three recent isolated D2 listening samples. None was judged convincingly bandoneon-like. A (v1.39) was preferred only among A/B/C, **not** over all historical results. Earlier sound references include v0.81–0.84 and musical F from v1.31. We will compare historical models under common conditions rather than automatically promote the newest version.
+The latest archived experiment is [v1.47](experiments/bandoneon/v147/README.md), an independent-review follow-up verifying the dominant empirical reed excitation and damping work, and recovering the dry structural parameter provenance. [v1.46](experiments/bandoneon/v146/README.md) audited three recent isolated D2 listening samples. None was judged convincingly bandoneon-like. A (v1.39) was preferred only among A/B/C, **not** over all historical results. Earlier sound references include v0.81–0.84 and musical F from v1.31. We will compare historical models under common conditions rather than automatically promote the newest version.
 
 ## Repository layout
 

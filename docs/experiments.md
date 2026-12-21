@@ -1,6 +1,8 @@
 # Experiment log and navigation
 
-Research state: [current state](../RESEARCH_STATE.md). This is an inventory, not a maturity ranking: missing version numbers are not assumed lost or never run. The individual notebooks and results remain authoritative. The index below was generated from repository commit `ce4dfe1f51de0230c693cb951bcb15e81584c5cf`.
+Research state: [current state](../RESEARCH_STATE.md). This is an inventory, not a maturity ranking: missing version numbers are not assumed lost or never run. The individual notebooks and results remain authoritative. The original index below was generated from repository commit `ce4dfe1f51de0230c693cb951bcb15e81584c5cf`.
+
+Updated with v1.47 independently of that snapshot.
 
 ## Selected milestones
 
@@ -15,10 +17,11 @@ Research state: [current state](../RESEARCH_STATE.md). This is an inventory, not
 | [v1.39](../experiments/bandoneon/v139/README.md) | Coherent midpoint numerical integration; isolated D2 listening candidate A. |
 | [v1.43](../experiments/bandoneon/v143/README.md), [v1.45](../experiments/bandoneon/v145/README.md) | Distributed and two-section downstream acoustics; not adopted on listening evidence. |
 | [v1.46](../experiments/bandoneon/v146/README.md) | Retrospective energy-distribution audit; recent A/B/C all unsatisfactory. |
+| [v1.47](../experiments/bandoneon/v147/README.md) | Independent review follow-up: reed excitation / damping power, energy-accounting and dry-mode provenance; no model change. |
 
 ## Archived version directories
 
-111 version directories are present in the indexed tree. Older prototypes are also in [the bandoneon root](../experiments/bandoneon/) and [results](../results/bandoneon/). See [early experiment log](#early-experiment-log) below.
+112 version directories are indexed (111 at the original snapshot, plus v1.47). Older prototypes are also in [the bandoneon root](../experiments/bandoneon/) and [results](../results/bandoneon/). See [early experiment log](#early-experiment-log) below.
 
 | Version | Notebook/directory | Availability |
 |---|---|---|
@@ -133,6 +136,7 @@ Research state: [current state](../RESEARCH_STATE.md). This is an inventory, not
 | v1.44 | [v144](../experiments/bandoneon/v144/README.md) | Experiment notebook |
 | v1.45 | [v145](../experiments/bandoneon/v145/README.md) | Experiment notebook |
 | v1.46 | [v146](../experiments/bandoneon/v146/README.md) | Experiment notebook |
+| v1.47 | [v147](../experiments/bandoneon/v147/README.md) | Experiment notebook |
 
 ## Early experiment log
 

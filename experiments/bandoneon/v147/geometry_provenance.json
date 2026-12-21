@@ -1,0 +1,31 @@
+{
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "tipMassMg": [
+    184.89080645387168,
+    0.0
+  ],
+  "modalMassMg": [
+    274.9487076948499,
+    85.36956894192465
+  ],
+  "dryFrequencyHz": [
+    73.41619333379566,
+    146.83234997366475
+  ],
+  "storedEffectiveFrequencyHz": [
+    75.99800111888919,
+    151.80605938173758
+  ],
+  "retuneCents": [
+    59.83579406150337,
+    57.671425181578485
+  ],
+  "maxAbsDifferences": {
+    "length": 0.0,
+    "width": 0.0,
+    "thickness": 0.0,
+    "firstModeShape": 0.0,
+    "firstModalMassKg": 0.0
+  }
+}
