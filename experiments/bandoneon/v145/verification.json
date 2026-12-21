@@ -1,0 +1,87 @@
+{
+  "noHousingControl": [
+    {
+      "phase": "early",
+      "pitchDeltaCents": -7.693845560652335e-13,
+      "harmonicRmsDb": 2.6974318198980606e-12,
+      "harmonicMaxDb": 1.1688428003253648e-11,
+      "absolute4To8kDeltaDb": 8.597567102697212e-13
+    },
+    {
+      "phase": "late",
+      "pitchDeltaCents": -3.765876499528531e-13,
+      "harmonicRmsDb": 4.610089911694364e-12,
+      "harmonicMaxDb": 1.7713830402499298e-11,
+      "absolute4To8kDeltaDb": -1.0444978215673473e-12
+    }
+  ],
+  "maximumMidpointEquationResidual": 2.15505964240581e-10,
+  "maximumDuctStepEnergyResidualJ": 3.6794179492484827e-16,
+  "maximumWholeRunAccountingResidualJ": 1.092162466151056e-12,
+  "refinements": {
+    "17->20": [
+      {
+        "phase": "early",
+        "pitchDeltaCents": 0.1358015084887927,
+        "harmonicRmsDb": 2.461836710234761,
+        "harmonicMaxDb": 12.36252585117645,
+        "absolute4To8kDeltaDb": -0.0895870031554935
+      },
+      {
+        "phase": "late",
+        "pitchDeltaCents": 0.028561783222869508,
+        "harmonicRmsDb": 2.1134901969521698,
+        "harmonicMaxDb": 8.85497570511308,
+        "absolute4To8kDeltaDb": -0.38984821921725654
+      }
+    ],
+    "20->21": [
+      {
+        "phase": "early",
+        "pitchDeltaCents": 0.00011658856897245329,
+        "harmonicRmsDb": 0.12561767220796113,
+        "harmonicMaxDb": 0.5722273619319438,
+        "absolute4To8kDeltaDb": 0.09464783898741302
+      },
+      {
+        "phase": "late",
+        "pitchDeltaCents": 0.0006565498155275407,
+        "harmonicRmsDb": 0.1883277898513302,
+        "harmonicMaxDb": 0.9889100711189247,
+        "absolute4To8kDeltaDb": 0.23382521111427934
+      }
+    ],
+    "19->22": [
+      {
+        "phase": "early",
+        "pitchDeltaCents": 0.11072580693349643,
+        "harmonicRmsDb": 2.210141474919574,
+        "harmonicMaxDb": 7.8050742616610265,
+        "absolute4To8kDeltaDb": 0.48366337764501566
+      },
+      {
+        "phase": "late",
+        "pitchDeltaCents": 0.015772217772628494,
+        "harmonicRmsDb": 2.5196615224668295,
+        "harmonicMaxDb": 13.354489077280725,
+        "absolute4To8kDeltaDb": -1.2154121871028138
+      }
+    ],
+    "5->23": [
+      {
+        "phase": "early",
+        "pitchDeltaCents": 0.11121260640507202,
+        "harmonicRmsDb": 3.608637892171331,
+        "harmonicMaxDb": 16.287028731010288,
+        "absolute4To8kDeltaDb": -1.8898374941060894
+      },
+      {
+        "phase": "late",
+        "pitchDeltaCents": 0.05546580887903829,
+        "harmonicRmsDb": 2.1881506104832202,
+        "harmonicMaxDb": 9.32467671995321,
+        "absolute4To8kDeltaDb": -0.0752607997333925
+      }
+    ]
+  }
+}
