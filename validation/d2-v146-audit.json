@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "d2-v146-audit",
+  "archiveCommit": "ce4dfe1f51de0230c693cb951bcb15e81584c5cf",
+  "description": "Frozen isolated D2 pressure-proxy numerical regression; not empirical validation",
+  "sourceFiles": {
+    "experiments/bandoneon/v134/d2_parameters.json": "fba3040b189cecf583bc8654361a4bbc56b494fb",
+    "experiments/bandoneon/v139/coupled_midpoint.mjs": "55e9301ca514a6e4d6bb30e8ca3739b841e21bec",
+    "experiments/bandoneon/v140/reciprocal_inertance.mjs": "99082862726fa83da5469b5888e3e1b3f359bab4",
+    "experiments/bandoneon/v143/duct.mjs": "b8db8b9151e36d6236dce3175f49d5e8f2d152bc",
+    "experiments/bandoneon/v143/duct_coupled.mjs": "5f1d5df3d08b1785743268fdb13b2cf9c0085da4",
+    "experiments/bandoneon/v144/pipe_fit.json": "55cea30410aad52020fc0fd9271b4de137a13865",
+    "experiments/bandoneon/v145/coupled.mjs": "088e76e78bc9d2e9136afffbab53f986c3188ce4",
+    "experiments/bandoneon/v145/expanding_duct.mjs": "9ece0c3fb9dfea5fafa9ddf91aebdcd1b3b084dd",
+    "experiments/bandoneon/v146/render_audit.mjs": "7c5acd5acf3d7c033f6121459b3763eb5ee13c2b",
+    "experiments/bandoneon/v146/results.json": "00e18ec2e3845e97b84b257627ef90993fbac139"
+  },
+  "entrypoint": "experiments/bandoneon/v146/render_audit.mjs",
+  "expected": "experiments/bandoneon/v146/results.json",
+  "sampleRateHz": 192000,
+  "durationSeconds": 2.2,
+  "samples": [
+    "A",
+    "B",
+    "C"
+  ],
+  "windowsSeconds": {
+    "early": [
+      0.5,
+      0.75
+    ],
+    "late": [
+      1.65,
+      1.9
+    ]
+  },
+  "bandEdgesHz": [
+    0,
+    1000,
+    2000,
+    4000,
+    8000
+  ],
+  "tolerances": {
+    "centroidHz": 0.0001,
+    "crestDb": 0.00001,
+    "bandFractions": 1e-7
+  },
+  "testedRuntime": {
+    "python": "3.12.16",
+    "node": "24.24.0",
+    "numpy": "2.3.5"
+  },
+  "notes": "Renderer fixes founder B, 650→350 Pa, grid and source weights; raw outputs are little-endian float64 on tested platform. Tolerances are numerical regression limits only."
+}

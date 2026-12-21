@@ -1,5 +1,31 @@
-# Research state
+# Research state — 2026-12-21
 
-Latest: v0.85 experimental pressure-coupled flexible leather outlet (experiments/bandoneon/v85/README.md). User liked v84 pressure test, not the detuning/co-vibration effect (too regular). Prioritize organic airflow/valve instability; overall bellows extension perceived as relatively stable. New single-mode flap coupled to series intermediate cavity; 10 pressure sweeps bass C3 and treble F#4, 3 thicknesses plus bypass and rigid controls. Bypass exact short regression. Flexible valves mostly stable at plateau, medium F#4 2.34 mm mean lift and 16 um RMS; rigid matched opening only 0.015 dB quieter, both octave locked. Rigid 1 mm causes ~6.1 Hz octave unlocking, not desirable flutter. Thin and medium bass deflection violate small-deflection assumptions, not physical predictions. No production changes. Next distributed geometrically nonlinear leather, actual topology, contact and spatial jet load, pressure accent and partial key tests, material sensitivity; preserve v84 pressure, v81/v83 bass, v70 original Oblivion. Construction specification and 284-slot inventory created locally in preceding iteration, remote sync unconfirmed; defer integration per user priority. High-register activation, direction-specific reed geometry, shared bellows and absolute SPL remain outstanding.
+This supersedes the v0.85-era navigation note without changing the historical experiment notebooks. Latest archived experiment: [v1.46](experiments/bandoneon/v146/README.md). Last listening decision: all recent isolated D2 A/B/C variants are far from a real bandoneon; A is comparatively closest, and earlier experiments sounded better according to the listener. Neither A nor musical F is established as the global best model.
 
-Parallel CFD: v0.80 experimental transient nonuniform CFD (experiments/bandoneon/v80/README.md). Dual conservative flux and slit checks pass; all three local meshes complete 20 us startup, but uniform comparisons differ from v71 (force 2.7–2.9%, flow 5.8–8.9%, velocity 8.5–13.1%). No convergence or completed periodic nonuniform spectrum. Next CFD: isolate discretization differences, manufactured solutions, compact Schur/restart, settled complex force/flow spectra. v78 uniform 25 um checkpoint preserved separately. No GPU implementation. Do not inject unconverged CFD harmonics into audio. Commit completed experiments and limitations.
+## Retained references, not successive replacements
+
+- **v0.70**: approved earlier extended performance; retain v0.69 C_reference mechanics. Separate CFD results not used as sound sources.
+- **v0.81 / v0.83**: fixed-gain register and articulation work, promising bass; weak upper-register activation remains.
+- **v0.84**: pressure-dependent listening test liked; regular detuning/co-vibration effect not liked. Prefer investigating organic pressure/airflow/valve effects rather than imposed regular modulation.
+- **v1.31 F / v1.32**: earlier preferred musical comparison; F preserved despite strict bass octave/pitch issues. v1.32 tested isolated pressures and the first 4.1 s at 192 kHz, not full-passage or real-instrument validation.
+- **v1.39 A**: numerical coherent-midpoint candidate; isolated D2 comparison only. v1.43 B and v1.45 C distributed models are rejected as adopted listening baselines, retained as research infrastructure.
+
+See [baseline registry](validation/baselines.md) for precise distinctions, input availability and recovery priorities.
+
+## Latest finding
+
+[v1.46](experiments/bandoneon/v146/README.md) audits early and late windows of 192 kHz raw A/B/C proxies, founder B and commanded 650→350 Pa. Late 4–8 kHz energy fractions (within 0–8 kHz) are 0.093%, 8.174%, 2.547%; centroids 340, 1125, 630 Hz respectively. B oversteers during attack **and sustain**; C does not solve the perceptual regression. Earlier [recorded D2](experiments/bandoneon/v133/README.md) had important harmonics H10 (~734 Hz) and H22 (~1615 Hz). Its recorded broadband energy fractions, pressure, transfer function and absolute SPL are not established. Do not equate higher harmonic medians with improved sound or infer the cause of the perceptual differences from spectral summaries alone.
+
+## Open scientific questions
+
+1. Re-establish matched historical listening baselines and add new, privately retained isolated notes at diverse pressures, hands, register and direction. Keep calibration and holdout partitions frozen before tuning.
+2. Review aerodynamic and acoustic energy coupling: v1.39 converges numerically but changing jet inertance and empirical force work remain unresolved. v1.40's conservative surrogate is a hypothesis, not a derived open-jet law.
+3. Distinguish radiation/observation from excitation. Existing jet-momentum and terminal-flow source weights, shielding and interference are uncertain. Measure geometry and radiation or constrain uncertainty before further speculative housing sweeps.
+4. Check mode shapes, actual reed excursion/large-deflection assumptions, octave locking, high-register activation, valve topology/contact and dynamic response. Distinguish commanded pressure from measured local pressure. Direction-specific geometry, shared bellows and calibrated SPL remain open.
+5. Keep CFD work separate until spatial and time convergence, independent force/flow checks and reciprocal FSI justification. v0.80 was a documented earlier nonuniform transient CFD state, not the latest overall model; its startup comparison did not establish periodic nonuniform spectra. See individual later CFD notebooks in the [index](docs/experiments.md).
+
+## Current engineering milestone
+
+Consolidate without rewriting research history: current docs, explicitly retained baselines, a frozen public D2 numerical reproduction case, small automated tests, and a shared validation module. Next extract stable physics kernels *only* after parity tests with frozen snapshots. Document units, ranges, input provenance, dependency and code revisions in every new experiment. No new purportedly improved acoustic model until we can test it against independent measurements and the retained perceptual baselines.
+
+See [validation protocol](validation/README.md), [reproduction](docs/research/reproduction.md), [architecture](docs/research/architecture.md) and [experiment index](docs/experiments.md).

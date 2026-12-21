@@ -1,40 +1,55 @@
 # AMI Simulation
 
-Acoustic Musical Instrument Simulation: a research project investigating sound generation from instrument geometry, materials, airflow, structural mechanics and acoustics. The first target is the bandoneon, particularly the historical Alfred Arnold 142-tone instrument.
+Acoustic Musical Instrument Simulation is a research project investigating how instrument geometry, materials, airflow, structural mechanics and acoustics produce sound. The first target is the bandoneon, particularly the historical Alfred Arnold 142-tone instrument. The long-term goal is a playable physically grounded digital instrument for [Tango Arranger](https://github.com/niwrA/tango-arranger), spatial audio and eventually interactive VR performance, including independently moving instrument bodies and bellows.
 
-## Approach
+## Research approach
 
-Build and experimentally validate an offline high-fidelity reference, then quantify the acoustic error introduced by model-order reduction before pursuing real-time performance. Preserve historical experiments, including failed ones. Separate instrument physics, performance trajectories, acoustic scene and recording/listening apparatus. Long-term targets include moving instrument bodies, binaural/VR performance and integration with [tango-arranger](https://github.com/niwrA/tango-arranger).
+Build and experimentally validate an offline high-fidelity reference, quantify the acoustic and performance error introduced by model-order reduction, then pursue real time. Separate instrument physics, performance trajectories, acoustic scene and recording/listening apparatus. Preserve negative results and historical experiments. Numerical verification and perceptual preference are useful but neither establishes empirical physical accuracy.
 
-## Repository contents
+## Start here
 
-- `experiments/bandoneon/`: original Python prototypes through v0.9, preserved without refactoring.
-- `results/bandoneon/`: generated synthetic MP3s, numerical CSVs and stationary CFD field data.
-- `docs/experiments.md`: research history and limitations.
-- `docs/references.md`: research sources and private reference recording timestamps.
+- [Research state](RESEARCH_STATE.md): current decisions, open physical questions and retained baselines.
+- [Experiment index](docs/experiments.md): archived notebook directories through v1.46, including earlier prototype history.
+- [Historical baselines](validation/baselines.md): musical, articulation and isolated-note candidates; not a single ranking.
+- [Validation protocol](validation/README.md): independent measurements, calibration and holdout rules, comparison metrics.
+- [Reproduction and tests](docs/research/reproduction.md): first executable, checksum-pinned public benchmark, including Node.js.
+- [Research architecture](docs/research/architecture.md): incremental shared implementation and snapshot policy.
+- [Sources](docs/references.md) and [listening lab](docs/listening/README.md): retained synthetic listening examples; original recordings are private.
 
-## Running
+The latest archived experiment is [v1.46](experiments/bandoneon/v146/README.md), a numerical audit of three recent isolated D2 listening samples. None was judged convincingly bandoneon-like. A (v1.39) was preferred only among A/B/C, **not** over all historical results. Earlier sound references include v0.81–0.84 and musical F from v1.31. We will compare historical models under common conditions rather than automatically promote the newest version.
 
-Install Python dependencies in a virtual environment and install FFmpeg separately (on PATH).
+## Repository layout
+
+- `experiments/bandoneon/`: historical executable prototypes and version-specific notebooks, including Python/Numba and Node.js research. Existing paths are retained for reproducibility.
+- `results/bandoneon/`: selected synthetic audio, numerical CSVs and CFD results.
+- `docs/`: research history, references and listening lab.
+- `src/ami/`: new shared research utilities, initially validation metrics only; archived physics kernels have not yet been migrated.
+- `validation/`: baseline registry, protocol and pinned public experiment manifests.
+- `tools/` and `tests/`: reproduction entrypoint and focused regression checks.
+
+## Reproduce the first public benchmark
+
+Python 3.12 and Node.js 24 are the initial tested runtime families; the exact tested versions and dependency instructions are in [reproduction](docs/research/reproduction.md). From the repository root:
 
 ```sh
 python -m venv .venv
-# Windows PowerShell: .venv/Scripts/Activate.ps1
 # Linux/macOS: source .venv/bin/activate
-pip install -r requirements.txt
-cd experiments/bandoneon
-python bandoneon_v08.py
-python bandoneon_v09.py
+# Windows PowerShell: .venv/Scripts/Activate.ps1
+python -m pip install -r requirements-research.txt
+python tools/reproduce.py --check
+python -m unittest discover -s tests -v
+node --test tests/duct.test.mjs
+python tools/reproduce.py --output /tmp/ami-d2-audit
 ```
 
-Other scripts can be run individually; v0.5 imports v0.4, and v0.9 requires the WAV produced by v0.8. The spatial prototype imports v0 and requires a separately acquired MIT KEMAR normal-pinna SOFA file; set the environment variable `SOFA` to its path. No external HRTF dataset is bundled. Some historical listening variants were produced by additional ad hoc postprocessing, so the archived scripts do not necessarily reproduce every MP3 byte-for-byte. The archived results are retained for comparison. CPU only so far; full reruns have not been tested as part of this archive preparation.
+The last command reconstructs all three D2 proxy waveforms and compares their metrics against v1.46. It does not alter archived files or require original recordings. It is not physical validation or a full rerun of 146 historical versions.
 
-## Scientific status
+### Historical scripts
 
-Experimental and unvalidated. Most audio comes from reduced-order fluid equations and diagnostic acoustic source mixing, not full CFD. The stationary D2Q9 experiment does not yet generate audio. Assumed dimensions and coefficients, excessive excursions, numerical convergence, energy conservation and microphone effects need investigation. Do not treat digital amplitude as calibrated SPL.
+Legacy Python experiments can be run with their individual notebook instructions and the original, unpinned `requirements.txt`; dependencies vary and may include pandas and FFmpeg. For example, from `experiments/bandoneon`, run `python bandoneon_v08.py` and then `python bandoneon_v09.py`. The latter requires the WAV produced by v0.8. The spatial prototype imports v0 and requires a separately acquired MIT KEMAR normal-pinna SOFA file, specified with `SOFA`. No HRTF dataset is bundled. Musical benchmarks can require earlier archives, user score/gestures and private inputs. Some archived audio used ad hoc postprocessing; byte-identical historical reproduction is not presumed. See individual notebooks for commands and limitations.
 
-Third-party recordings, extracted reference clips and video frames are excluded. No software license has yet been selected; public visibility alone does not grant reuse rights.
+## Scientific status and data
 
-- v0.55: matched fine-grid conservative advection and half-step sensitivity; downstream feedback deferred. See experiments/bandoneon/v55/README.md.
+Experimental and unvalidated as a real instrument model. Most audio comes from reduced-order fluid equations and diagnostic acoustic source mixing, not full CFD. Stationary and prescribed-motion CFD do not yet provide converged, validated coupled audio sources. Actual geometry, pressure, source radiation, excessive excursions and empirical jet work remain important uncertainties. Digital amplitude is not calibrated SPL; improvements in one normalized spectral metric do not demonstrate improved realism.
 
-- [v0.57: matched register excitation and loudness audit](experiments/bandoneon/v57/README.md)
+Third-party recordings, extracted reference clips, video frames and private score/gesture inputs must not be published. Only permitted synthetic audio and non-identifying research results belong here. No software license has yet been selected.

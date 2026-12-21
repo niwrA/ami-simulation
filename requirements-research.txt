@@ -1,0 +1,3 @@
+# Verified environment for the public D2 reproduction and shared metrics.
+# Historical Python kernels have a separate, not yet locked dependency set.
+numpy==2.3.5
